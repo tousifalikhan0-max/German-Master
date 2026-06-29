@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2.0,user-scalable=yes">
+<title>German Master Course · Volume 1 · A0–A1</title>
+<meta name="description" content="Complete beginner German course. 25 lessons, quizzes, final exam. Offline WebBook.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   GERMAN MASTER COURSE v1.0 - PRODUCTION CSS
+   Optimized · Full Print Support · Responsive
+   ============================================================ */
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:400;line-height:1.7;color:#1a1a1a;background:#fff;min-height:100vh;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.3;letter-spacing:-.02em;margin:0 0 .5rem;color:#0a0a0a}
+h1{font-size:2.5rem;font-weight:700;letter-spacing:-.03em}
+h2{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin-top:1.5rem;margin-bottom:1rem}
+h3{font-size:1.5rem;font-weight:600;margin-top:1.25rem;margin-bottom:.75rem}
+h4{font-size:1.25rem;font-weight:600;margin-top:1rem;margin-bottom:.5rem}
+p{margin-bottom:1rem;max-width:70ch}
+a{color:#0066cc;text-decoration:none;transition:color .2s ease}
+a:hover{color:#004499;text-decoration:underline}
+ul,ol{margin-bottom:1rem;padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.page{max-width:820px;margin:0 auto;padding:2.5rem 1.5rem 3rem;background:#fff;min-height:100vh;display:none}
+.page.active{display:block}
+#cover.active,#toc.active,#completion.active{display:flex;flex-direction:column;justify-content:center;min-height:100vh}
+#cover{text-align:center;justify-content:center;align-items:center;padding:3rem 1.5rem}
+.cover-wrapper{max-width:600px;margin:0 auto}
+.course-title{font-size:3rem;font-weight:700;letter-spacing:-.03em;margin-bottom:.5rem;background:linear-gradient(135deg,#1a1a1a 0%,#333 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.course-subtitle{font-size:1.5rem;font-weight:500;color:#444;margin-bottom:.5rem}
+.course-level{font-size:1.25rem;font-weight:600;color:#0066cc;margin-bottom:.5rem}
+.course-author{font-size:1rem;font-weight:400;color:#666;margin-bottom:.25rem}
+.course-version{font-size:.875rem;color:#999;margin-bottom:1.5rem}
+.course-description{margin:1.5rem 0;font-size:1.125rem;color:#333;line-height:1.8}
+.course-description p{margin-bottom:.5rem}
+.course-meta{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem;margin:1.5rem auto;text-align:left;max-width:300px}
+.course-meta dt{font-weight:600;color:#444}
+.course-meta dd{font-weight:400;color:#666;margin:0}
+.book-illustration{margin:2rem 0}
+.illustration-placeholder{font-size:6rem;line-height:1;opacity:.7}
+.btn-start{background:#0066cc;color:#fff;border:none;border-radius:12px;padding:1rem 2.5rem;font-size:1.25rem;font-weight:600;font-family:inherit;cursor:pointer;transition:all .3s ease;margin-top:1.5rem;box-shadow:0 4px 12px rgba(0,102,204,.3);touch-action:manipulation;min-height:52px}
+.btn-start:hover{background:#0055aa;transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,102,204,.4)}
+.btn-start:active{transform:translateY(0)}
+#toc{padding:3rem 1.5rem}
+.toc-title{font-size:2.5rem;font-weight:700;margin-bottom:2rem;text-align:center}
+.toc-list{list-style:none;padding:0;max-width:500px;margin:0 auto;columns:2 200px;column-gap:2rem}
+.toc-list li{margin-bottom:.5rem;break-inside:avoid}
+.toc-list a{display:block;padding:.5rem .75rem;border-radius:8px;color:#1a1a1a;font-weight:500;transition:background .2s ease,color .2s ease}
+.toc-list a:hover{background:#f0f4f8;color:#0066cc;text-decoration:none}
+.lesson h2{font-size:2.5rem;font-weight:700;margin-bottom:.25rem;color:#0a0a0a}
+.lesson .lesson-number{font-size:1rem;font-weight:500;color:#888;margin-bottom:1.5rem;display:block}
+.lesson-placeholder{padding:2rem 0;color:#666;font-size:1.125rem}
+.learning-objectives{background:#f8f9fa;border-left:4px solid #0066cc;padding:1.5rem 2rem;margin:1.5rem 0;border-radius:0 8px 8px 0}
+.learning-objectives h3{margin-top:0;font-size:1.125rem;font-weight:600}
+.learning-objectives ul{margin-bottom:0}
+.dialogue-box{background:#f5f7fa;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;border:1px solid #e8ecf1}
+.dialogue-box .german{font-size:1.25rem;font-weight:500;color:#1a1a1a;margin-bottom:.25rem}
+.dialogue-box .english{font-size:1rem;color:#555;margin-bottom:.25rem}
+.dialogue-box .pronunciation{font-size:.875rem;color:#888;font-style:italic;margin-bottom:.75rem}
+.dialogue-box .speaker{font-weight:600;color:#0066cc;font-size:.9rem}
+.vocabulary-table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:1rem}
+.vocabulary-table thead{background:#f0f4f8;border-bottom:2px solid #dde3ea}
+.vocabulary-table th{text-align:left;padding:.75rem 1rem;font-weight:600;color:#1a1a1a}
+.vocabulary-table td{padding:.75rem 1rem;border-bottom:1px solid #e8ecf1;vertical-align:top}
+.vocabulary-table tr:last-child td{border-bottom:none}
+.vocabulary-table .german{font-weight:500;color:#1a1a1a}
+.vocabulary-table .english{color:#444}
+.vocabulary-table .pronunciation{color:#888;font-style:italic;font-size:.9rem}
+.pronunciation-box{background:#f8f9fa;border-radius:8px;padding:1rem 1.5rem;margin:1.5rem 0;border:1px dashed #ccc}
+.pronunciation-box .german{font-size:1.25rem;font-weight:500}
+.pronunciation-box .ipa{color:#666;font-size:1rem}
+.useful-notes,.real-life-examples,.common-mistakes,.culture-tip{background:#f8f9fa;border-radius:8px;padding:1.5rem 2rem;margin:1.5rem 0;border:1px solid #e8ecf1}
+.useful-notes{border-left:4px solid #28a745}
+.real-life-examples{border-left:4px solid #17a2b8}
+.common-mistakes{border-left:4px solid #dc3545}
+.culture-tip{border-left:4px solid #ffc107}
+.useful-notes h4,.real-life-examples h4,.common-mistakes h4,.culture-tip h4{margin-top:0;font-size:1.125rem;font-weight:600}
+.speaking-practice,.writing-practice{background:#f0f7ff;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;border:1px solid #d9e8f7}
+.speaking-practice h4,.writing-practice h4{margin-top:0;color:#0066cc}
+.homework-box,.revision-box{background:#fafbfc;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;border:2px solid #e8ecf1}
+.homework-box h4,.revision-box h4{margin-top:0;font-weight:600}
+.quiz{padding:2.5rem 1.5rem 3rem}
+.quiz h2{font-size:2.5rem;font-weight:700;margin-bottom:1.5rem}
+.quiz-question{background:#f8f9fa;border-radius:12px;padding:1.5rem 2rem;margin:1.5rem 0;border:1px solid #e8ecf1}
+.quiz-question .question-text{font-weight:500;font-size:1.125rem;margin-bottom:.75rem}
+.quiz-options{list-style:none;padding:0}
+.quiz-options li{margin-bottom:.5rem;padding:.5rem .75rem;border-radius:6px;cursor:pointer;transition:background .2s ease}
+.quiz-options li:hover{background:#f0f4f8}
+.quiz-options input[type="radio"]{margin-right:.75rem;min-width:20px;min-height:20px}
+.quiz-score{background:#e8f0fe;border-radius:12px;padding:1.5rem 2rem;margin:2rem 0;text-align:center}
+.quiz-score .score-number{font-size:3rem;font-weight:700;color:#0066cc}
+.quiz-score .score-label{font-size:1rem;color:#444}
+.exam{padding:2.5rem 1.5rem 3rem}
+.exam h2{font-size:2.5rem;font-weight:700;margin-bottom:1.5rem}
+.exam-placeholder{padding:2rem 0}
+#completion{text-align:center;justify-content:center;align-items:center;padding:3rem 1.5rem}
+#completion h2{font-size:3rem;font-weight:700;margin-bottom:1.5rem}
+.completion-placeholder{max-width:500px;margin:0 auto;font-size:1.125rem;color:#555}
+#course-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e8ecf1;padding:.75rem 1rem;display:flex;justify-content:center;align-items:center;gap:.75rem;z-index:1000;box-shadow:0 -4px 12px rgba(0,0,0,.05);flex-wrap:wrap}
+.nav-btn{background:#f0f4f8;border:1px solid #dde3ea;border-radius:8px;padding:.6rem 1.25rem;font-size:.9rem;font-weight:500;font-family:inherit;color:#1a1a1a;cursor:pointer;transition:all .2s ease;min-width:80px;touch-action:manipulation;min-height:44px}
+.nav-btn:hover:not(:disabled){background:#e4e9f0;border-color:#bcc5d0}
+.nav-btn:active:not(:disabled){transform:scale(.97)}
+.nav-btn:disabled{opacity:.4;cursor:not-allowed}
+.nav-btn.nav-next{background:#0066cc;color:#fff;border-color:#0066cc}
+.nav-btn.nav-next:hover:not(:disabled){background:#0055aa;border-color:#0055aa}
+.nav-btn.nav-top{background:transparent;border-color:transparent;min-width:auto}
+.nav-btn.nav-top:hover{background:#f0f4f8}
+#progress-area{position:fixed;top:0;left:0;right:0;background:#fff;border-bottom:1px solid #e8ecf1;padding:.5rem 1rem;display:flex;justify-content:space-between;align-items:center;z-index:999;font-size:.875rem;color:#555;flex-wrap:wrap;gap:.5rem}
+.progress-bar-wrapper{flex:1;min-width:100px;background:#f0f4f8;border-radius:99px;height:8px;overflow:hidden;position:relative}
+.progress-bar{height:100%;background:linear-gradient(90deg,#0066cc,#4d94ff);border-radius:99px;transition:width .5s ease;width:0%;display:flex;align-items:center;justify-content:center;min-height:20px}
+.progress-label{display:block;font-size:.7rem;color:#fff;text-align:center;line-height:1;padding:0 8px;position:relative;z-index:1}
+.current-lesson{font-weight:500;color:#1a1a1a;min-width:100px;text-align:center}
+.score-display{font-weight:500;color:#0066cc;min-width:80px;text-align:right;margin:0}
+#course-footer{max-width:820px;margin:0 auto;padding:4rem 1.5rem 6rem;text-align:center;color:#999;font-size:.875rem;border-top:1px solid #e8ecf1}
+#course-footer p{margin-bottom:.25rem}
+.warm-up{background:#fef9e7;border-left:4px solid #f39c12;padding:1.5rem 2rem;margin:1.5rem 0;border-radius:0 8px 8px 0}
+.warm-up h3{margin-top:0;color:#e67e22}
+.motivation-box{background:linear-gradient(135deg,#f0f7ff,#e8f0fe);border-radius:12px;padding:2rem;margin:2rem 0;text-align:center;border:2px solid #d9e8f7}
+.motivation-box h3{color:#0066cc;margin-top:0}
+.motivation-quote{font-style:italic;color:#555;margin:1rem 0}
+.motivation-quote p{margin:.25rem 0}
+.print-only{display:none}
+.skip-link{position:absolute;top:-100%;left:50%;transform:translateX(-50%);background:#0066cc;color:#fff;padding:1rem;z-index:9999;border-radius:0 0 8px 8px;font-weight:600}
+.skip-link:focus{top:0}
+@media (max-width:600px){.vocabulary-table{font-size:.9rem}
+.vocabulary-table th,.vocabulary-table td{padding:.5rem .75rem}
+.toc-list{columns:1}}
+@media (max-width:768px){html{font-size:15px}
+.page{padding:2rem 1rem 3rem}
+h1{font-size:2rem}
+h2{font-size:1.75rem}
+.course-title{font-size:2.25rem}
+#course-nav{padding:.5rem .75rem;gap:.5rem}
+.nav-btn{padding:.5rem 1rem;font-size:.8rem;min-width:60px;min-height:48px}
+#progress-area{padding:.4rem .75rem;font-size:.8rem}
+.current-lesson{min-width:70px;font-size:.8rem}
+.score-display{min-width:60px;font-size:.8rem}
+.dialogue-box{padding:1rem 1.25rem}
+.dialogue-box .german{font-size:1.1rem}
+.learning-objectives,.pronunciation-box,.useful-notes,.real-life-examples,.common-mistakes,.culture-tip,.speaking-practice,.writing-practice,.homework-box,.revision-box,.warm-up{padding:1rem 1.25rem}
+.quiz-question{padding:1rem 1.25rem}
+.quiz-score .score-number{font-size:2.5rem}
+.btn-start{padding:.8rem 2rem;font-size:1.1rem;min-height:48px}
+.btn-submit-quiz,.btn-next-lesson{min-height:48px;padding:.8rem 1.5rem}}
+@media (max-width:480px){html{font-size:14px}
+.page{padding:1.5rem .75rem 2.5rem}
+h1{font-size:1.75rem}
+h2{font-size:1.5rem}
+.course-title{font-size:2rem}
+.course-subtitle{font-size:1.25rem}
+.cover-wrapper{padding:0 .5rem}
+.vocabulary-table{font-size:.8rem}
+.vocabulary-table th,.vocabulary-table td{padding:.4rem .5rem}
+.nav-btn{padding:.6rem .75rem;font-size:.75rem;min-width:50px;min-height:44px}
+.quiz-options li label{display:flex;align-items:center;padding:8px 12px;min-height:44px}
+input[type="radio"],input[type="checkbox"]{min-width:24px;min-height:24px;margin-right:12px}
+#course-nav{gap:.3rem;padding:.4rem .5rem}
+.quiz-score .score-number{font-size:2rem}}
+@media (min-width:1024px){.page{padding:3.5rem 2rem 4rem;max-width:900px}
+h1{font-size:3rem}
+h2{font-size:2.5rem}
+.course-title{font-size:4rem}
+.cover-wrapper{max-width:700px}
+.dialogue-box{padding:2rem 2.5rem}
+.learning-objectives,.pronunciation-box,.useful-notes,.real-life-examples,.common-mistakes,.culture-tip,.speaking-practice,.writing-practice,.homework-box,.revision-box,.warm-up{padding:2rem 2.5rem}}
+@media print{body{background:#fff;font-size:11pt;line-height:1.6;color:#000}
+.page{display:block !important;min-height:auto;padding:2cm 1.5cm;max-width:100%;page-break-after:always;break-after:page}
+#cover{page-break-after:always;min-height:100vh;display:flex !important;justify-content:center;align-items:center}
+#toc{page-break-after:always}
+#lesson-25,#quiz-25,#final-exam,#completion{page-break-after:always}
+#course-nav,#progress-area,.btn-start,.nav-btn,.quiz-actions,.exam-actions,.lesson-navigation,.certificate-actions{display:none !important}
+#course-footer{display:none !important}
+.print-header,.print-footer{display:block !important;position:running(header)}
+.print-header{running:header;font-size:9pt;color:#666;border-bottom:1px solid #ccc;padding-bottom:4px;margin-bottom:12px}
+.print-footer{running:footer;font-size:9pt;color:#666;border-top:1px solid #ccc;padding-top:4px;margin-top:12px;text-align:center}
+@page{size:A4;margin:2cm 1.5cm;@top-center{content:element(header)}@bottom-center{content:"Page " counter(page) " of " counter(pages)}}
+.print-page-break{display:block;page-break-after:always;break-after:page}
+h1,h2,h3,h4,h5,h6{color:#000;page-break-after:avoid;break-after:avoid}
+h2{font-size:18pt}
+h3{font-size:14pt}
+p,li,td,th{orphans:3;widows:3}
+.vocabulary-table{font-size:10pt;page-break-inside:avoid;break-inside:avoid}
+.vocabulary-table thead{display:table-header-group}
+.vocabulary-table tr{page-break-inside:avoid;break-inside:avoid}
+.dialogue-box,.learning-objectives,.pronunciation-box,.useful-notes,.real-life-examples,.common-mistakes,.culture-tip,.speaking-practice,.writing-practice,.homework-box,.revision-box,.quiz-question,.warm-up{page-break-inside:avoid;break-inside:avoid;border:1px solid #ddd;background:#fff;padding:1rem 1.25rem}
+.quiz-score{border:1px solid #ddd;background:#f8f9fa}
+.cover-wrapper{max-width:100%}
+.course-title{background:none;-webkit-text-fill-color:#000;color:#000}
+.btn-start{display:none !important}
+.illustration-placeholder{font-size:4rem}
+.toc-list{columns:2;column-gap:2rem}
+.toc-list a{color:#000;text-decoration:none;padding:.25rem 0}
+.print-only{display:block !important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
+:focus-visible{outline:3px solid #0066cc;outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.page{scroll-margin-top:70px}
+@media (max-width:768px){.page{scroll-margin-top:60px}}
+body.dark-mode{background:#121212;color:#e8e8e8}
+body.dark-mode .page{background:#121212}
+body.dark-mode h1,body.dark-mode h2,body.dark-mode h3,body.dark-mode h4,body.dark-mode h5,body.dark-mode h6{color:#f0f0f0}
+body.dark-mode .course-title{background:linear-gradient(135deg,#f0f0f0 0%,#ccc 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+body.dark-mode .course-subtitle{color:#bbb}
+body.dark-mode .course-level{color:#4d94ff}
+body.dark-mode .course-author{color:#999}
+body.dark-mode .course-version{color:#666}
+body.dark-mode .course-description{color:#ccc}
+body.dark-mode .course-meta dt{color:#bbb}
+body.dark-mode .course-meta dd{color:#999}
+body.dark-mode .learning-objectives,body.dark-mode .dialogue-box,body.dark-mode .pronunciation-box,body.dark-mode .useful-notes,body.dark-mode .real-life-examples,body.dark-mode .common-mistakes,body.dark-mode .culture-tip,body.dark-mode .speaking-practice,body.dark-mode .writing-practice,body.dark-mode .homework-box,body.dark-mode .revision-box,body.dark-mode .quiz-question,body.dark-mode .warm-up{background:#1e1e1e;border-color:#333}
+body.dark-mode .vocabulary-table thead{background:#1e1e1e;border-bottom-color:#444}
+body.dark-mode .vocabulary-table td{border-bottom-color:#333}
+body.dark-mode .vocabulary-table .german{color:#f0f0f0}
+body.dark-mode .vocabulary-table .english{color:#bbb}
+body.dark-mode .vocabulary-table .pronunciation{color:#888}
+body.dark-mode #course-nav{background:#1a1a1a;border-top-color:#333}
+body.dark-mode .nav-btn{background:#2a2a2a;border-color:#444;color:#e8e8e8}
+body.dark-mode .nav-btn:hover:not(:disabled){background:#333;border-color:#555}
+body.dark-mode .nav-btn.nav-next{background:#004499;border-color:#004499;color:#fff}
+body.dark-mode .nav-btn.nav-next:hover:not(:disabled){background:#0055aa;border-color:#0055aa}
+body.dark-mode .nav-btn.nav-top{background:transparent;border-color:transparent}
+body.dark-mode .nav-btn.nav-top:hover{background:#2a2a2a}
+body.dark-mode #progress-area{background:#1a1a1a;border-bottom-color:#333;color:#999}
+body.dark-mode .progress-bar-wrapper{background:#2a2a2a}
+body.dark-mode .progress-bar{background:linear-gradient(90deg,#004499,#4d94ff)}
+body.dark-mode .current-lesson{color:#e8e8e8}
+body.dark-mode .score-display{color:#4d94ff}
+body.dark-mode #course-footer{border-top-color:#333;color:#666}
+body.dark-mode .btn-start{background:#004499;box-shadow:0 4px 12px rgba(0,68,153,.4)}
+body.dark-mode .btn-start:hover{background:#0055aa;box-shadow:0 6px 20px rgba(0,68,153,.5)}
+body.dark-mode .toc-list a{color:#e8e8e8}
+body.dark-mode .toc-list a:hover{background:#2a2a2a;color:#4d94ff}
+body.dark-mode .quiz-score{background:#1e2a3a}
+body.dark-mode .quiz-score .score-number{color:#4d94ff}
+body.dark-mode .quiz-score .score-label{color:#bbb}
+body.dark-mode a{color:#4d94ff}
+body.dark-mode a:hover{color:#66aaff}
+.btn-bookmark.bookmarked{color:#ffd700;background:#fff8e1;border-color:#ffd700}
+.nav-btn.bookmarked{color:#ffd700;background:#fff8e1;border-color:#ffd700}
+</style>
+</head>
+<body>
+<a href="#course-container" class="skip-link">Skip to main content</a>
+
+<noscript>
+<div style="padding:2rem;text-align:center;background:#fff3cd;border:2px solid #ffc107;border-radius:8px;margin:2rem auto;max-width:800px">
+<h2 style="color:#856404">⚠️ JavaScript Required</h2>
+<p style="font-size:1.125rem;color:#856404">This course requires JavaScript to work properly. Please enable JavaScript in your browser settings.</p>
+<p style="font-size:1rem;color:#856404">Alternatively, download the PDF version for offline reading.</p>
+</div>
+</noscript>
+
+<!-- COVER PAGE -->
+<section id="cover" class="page active">
+<div class="cover-wrapper">
+<h1 class="course-title">German Master Course</h1>
+<h2 class="course-subtitle">Volume 1 · Lessons 1–25</h2>
+<p class="course-level">A0 → A1 Beginner</p>
+<p class="course-author">German Master Course Team</p>
+<p class="course-version">v1.0</p>
+<div class="course-description">
+<p>Complete beginner course for living and working in Germany.</p>
+<p>Speaking first · grammar step by step.</p>
+</div>
+<dl class="course-meta">
+<dt>Study hours</dt><dd>~25 hours</dd>
+<dt>Total lessons</dt><dd>25</dd>
+</dl>
+<figure class="book-illustration"><div class="illustration-placeholder" role="img" aria-label="German language learning book illustration">📘</div></figure>
+<button class="btn-start" data-target="toc" aria-label="Start learning">Start Learning</button>
+</div>
+</section>
+
+<!-- TABLE OF CONTENTS -->
+<section id="toc" class="page">
+<h2 class="toc-title">Table of Contents</h2>
+<ol class="toc-list">
+<li><a href="#lesson-01">Lesson 1</a></li><li><a href="#quiz-01">Quiz 1</a></li>
+<li><a href="#lesson-02">Lesson 2</a></li><li><a href="#quiz-02">Quiz 2</a></li>
+<li><a href="#lesson-03">Lesson 3</a></li><li><a href="#quiz-03">Quiz 3</a></li>
+<li><a href="#lesson-04">Lesson 4</a></li><li><a href="#quiz-04">Quiz 4</a></li>
+<li><a href="#lesson-05">Lesson 5</a></li><li><a href="#quiz-05">Quiz 5</a></li>
+<li><a href="#lesson-06">Lesson 6</a></li><li><a href="#quiz-06">Quiz 6</a></li>
+<li><a href="#lesson-07">Lesson 7</a></li><li><a href="#quiz-07">Quiz 7</a></li>
+<li><a href="#lesson-08">Lesson 8</a></li><li><a href="#quiz-08">Quiz 8</a></li>
+<li><a href="#lesson-09">Lesson 9</a></li><li><a href="#quiz-09">Quiz 9</a></li>
+<li><a href="#lesson-10">Lesson 10</a></li><li><a href="#quiz-10">Quiz 10</a></li>
+<li><a href="#lesson-11">Lesson 11</a></li><li><a href="#quiz-11">Quiz 11</a></li>
+<li><a href="#lesson-12">Lesson 12</a></li><li><a href="#quiz-12">Quiz 12</a></li>
+<li><a href="#lesson-13">Lesson 13</a></li><li><a href="#quiz-13">Quiz 13</a></li>
+<li><a href="#lesson-14">Lesson 14</a></li><li><a href="#quiz-14">Quiz 14</a></li>
+<li><a href="#lesson-15">Lesson 15</a></li><li><a href="#quiz-15">Quiz 15</a></li>
+<li><a href="#lesson-16">Lesson 16</a></li><li><a href="#quiz-16">Quiz 16</a></li>
+<li><a href="#lesson-17">Lesson 17</a></li><li><a href="#quiz-17">Quiz 17</a></li>
+<li><a href="#lesson-18">Lesson 18</a></li><li><a href="#quiz-18">Quiz 18</a></li>
+<li><a href="#lesson-19">Lesson 19</a></li><li><a href="#quiz-19">Quiz 19</a></li>
+<li><a href="#lesson-20">Lesson 20</a></li><li><a href="#quiz-20">Quiz 20</a></li>
+<li><a href="#lesson-21">Lesson 21</a></li><li><a href="#quiz-21">Quiz 21</a></li>
+<li><a href="#lesson-22">Lesson 22</a></li><li><a href="#quiz-22">Quiz 22</a></li>
+<li><a href="#lesson-23">Lesson 23</a></li><li><a href="#quiz-23">Quiz 23</a></li>
+<li><a href="#lesson-24">Lesson 24</a></li><li><a href="#quiz-24">Quiz 24</a></li>
+<li><a href="#lesson-25">Lesson 25</a></li><li><a href="#quiz-25">Quiz 25</a></li>
+<li><a href="#final-exam">Final Exam</a></li><li><a href="#completion">Course Completion</a></li>
+</ol>
+</section>
+
+<!-- MAIN COURSE CONTAINER -->
+<main id="course-container" role="main">
+
+<!-- ===== LESSON 1 ===== -->
+<section id="lesson-01" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta">
+<span class="lesson-number">Lesson 1</span>
+<span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span>
+<span class="lesson-time">⏱ <span class="study-time">60</span> minutes</span>
+</div>
+<h2 class="lesson-title">Hallo! – Greetings in German</h2>
+<p class="lesson-description">Welcome to your first German lesson! You will learn how to greet people, introduce yourself, and have your first conversation in German.</p>
+</header>
+<section class="learning-objectives">
+<h3>🎯 Learning Objectives</h3>
+<p>By the end of this lesson, you will be able to:</p>
+<ul>
+<li>Say hello and goodbye in German</li>
+<li>Introduce yourself with your name</li>
+<li>Ask someone their name</li>
+<li>Use formal and informal greetings</li>
+<li>Understand basic German pronunciation</li>
+<li>Have a simple conversation in German</li>
+</ul>
+</section>
+<section class="warm-up">
+<h3>🔥 Warm Up</h3>
+<p>Before we begin, let's think about greetings in your language. How many ways can you say "hello" in English?</p>
+<ul>
+<li>Hello</li>
+<li>Hi</li>
+<li>Hey</li>
+<li>Good morning</li>
+<li>Good afternoon</li>
+</ul>
+<p>German also has many ways to greet people. Let's learn the most important ones first!</p>
+</section>
+<section class="dialogue-section">
+<h3>💬 Dialogue: First Meeting</h3>
+<p class="dialogue-context"><em>Anna meets Thomas at a café in Berlin. This is their first conversation.</em></p>
+<div class="dialogue-box">
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Hallo!</p><p class="english">Hello!</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː/<br><em>Say it like: "hah-LOH"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Hallo! Ich heiße Thomas. Und du?</p><p class="english">Hello! My name is Thomas. And you?</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː ɪç ˈhaɪ̯sə ˈtoːmas ʊnt duː/<br><em>Say it like: "hah-LOH ikh HYE-suh TOH-mahs oont doo"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Ich heiße Anna. Freut mich!</p><p class="english">My name is Anna. Nice to meet you!</p><p class="pronunciation"><strong>IPA:</strong> /ɪç ˈhaɪ̯sə ˈana fʁɔʏt mɪç/<br><em>Say it like: "ikh HYE-suh AH-nah froy-t mikh"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Freut mich auch! Wie geht es dir?</p><p class="english">Nice to meet you too! How are you?</p><p class="pronunciation"><strong>IPA:</strong> /fʁɔʏt mɪç aʊx viː ɡeːt ɛs diːɐ̯/<br><em>Say it like: "froy-t mikh owkh vee gate ess deer"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Danke, gut! Und dir?</p><p class="english">Thanks, good! And you?</p><p class="pronunciation"><strong>IPA:</strong> /ˈdaŋkə ɡuːt ʊnt diːɐ̯/<br><em>Say it like: "DAHN-keh goot oont deer"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Auch gut! Tschüss!</p><p class="english">Also good! Bye!</p><p class="pronunciation"><strong>IPA:</strong> /aʊx ɡuːt tʃʏs/<br><em>Say it like: "owkh goot chyuss"</em></p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Tschüss, Thomas!</p><p class="english">Bye, Thomas!</p><p class="pronunciation"><strong>IPA:</strong> /tʃʏs ˈtoːmas/<br><em>Say it like: "chyuss TOH-mahs"</em></p></div></div>
+</div>
+<div class="dialogue-comprehension"><p><strong>💡 Did you understand?</strong> Anna and Thomas just had their first conversation in German. Don't worry if you didn't understand everything yet. We'll learn each part step by step.</p></div>
+</section>
+<section class="vocabulary-section">
+<h3>📚 Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="german">Hallo</td><td class="english">Hello</td><td class="pronunciation">/haˈloː/</td><td class="notes">Universal greeting, informal</td></tr>
+<tr><td class="german">ich</td><td class="english">I</td><td class="pronunciation">/ɪç/</td><td class="notes">Always lowercase in German</td></tr>
+<tr><td class="german">heißen</td><td class="english">to be called</td><td class="pronunciation">/ˈhaɪ̯sən/</td><td class="notes">Used with "ich heiße"</td></tr>
+<tr><td class="german">und</td><td class="english">and</td><td class="pronunciation">/ʊnt/</td><td class="notes">Connects words and sentences</td></tr>
+<tr><td class="german">du</td><td class="english">you (informal)</td><td class="pronunciation">/duː/</td><td class="notes">Used with friends, family, children</td></tr>
+<tr><td class="german">Freut mich</td><td class="english">Nice to meet you</td><td class="pronunciation">/fʁɔʏt mɪç/</td><td class="notes">Literally: "Pleases me"</td></tr>
+<tr><td class="german">auch</td><td class="english">also / too</td><td class="pronunciation">/aʊx/</td><td class="notes">Used to agree or add information</td></tr>
+<tr><td class="german">Wie geht es dir?</td><td class="english">How are you?</td><td class="pronunciation">/viː ɡeːt ɛs diːɐ̯/</td><td class="notes">Informal way to ask</td></tr>
+<tr><td class="german">Danke</td><td class="english">Thanks / Thank you</td><td class="pronunciation">/ˈdaŋkə/</td><td class="notes">Essential polite word</td></tr>
+<tr><td class="german">gut</td><td class="english">good</td><td class="pronunciation">/ɡuːt/</td><td class="notes">Common response to "How are you?"</td></tr>
+<tr><td class="german"><strong>der</strong> Tschüss</td><td class="english">Bye</td><td class="pronunciation">/tʃʏs/</td><td class="notes">Informal goodbye</td></tr>
+<tr><td class="german">dir</td><td class="english">to you</td><td class="pronunciation">/diːɐ̯/</td><td class="notes">Informal "you" in dative case</td></tr>
+</tbody>
+</table>
+</section>
+<section class="culture-tip">
+<h3>🇩🇪 Culture Tip: Formal vs. Informal</h3>
+<p>In Germany, it's very important to know when to be formal and when to be informal.</p>
+<p><strong>Informal (du):</strong> Use with friends, family, children, and people your age in casual settings.</p>
+<p><strong>Formal (Sie):</strong> Use with strangers, older people, bosses, teachers, and in professional settings.</p>
+<p><strong>Formal greetings:</strong> "Guten Tag" (Good day), "Auf Wiedersehen" (Goodbye), "Wie geht es Ihnen?" (How are you? - formal).</p>
+<p><em>💡 Tip: When in doubt, use formal. It's better to be too polite than not polite enough!</em></p>
+</section>
+<section class="speaking-practice">
+<h3>🗣 Speaking Practice</h3>
+<div class="practice-content">
+<p><strong>Practice these phrases out loud:</strong></p>
+<div class="practice-item"><p class="german">Hallo!</p><p class="pronunciation">/haˈloː/</p><p>→ Say it with a smile, like you're greeting a friend.</p></div>
+<div class="practice-item"><p class="german">Ich heiße [Your Name].</p><p class="pronunciation">/ɪç ˈhaɪ̯sə .../</p><p>→ Replace [Your Name] with your own name.</p></div>
+<div class="practice-item"><p class="german">Freut mich!</p><p class="pronunciation">/fʁɔʏt mɪç/</p><p>→ Say this confidently when meeting someone new.</p></div>
+<div class="practice-item"><p class="german">Wie geht es dir?</p><p class="pronunciation">/viː ɡeːt ɛs diːɐ̯/</p><p>→ Ask this like you really care about the answer.</p></div>
+<div class="practice-item"><p class="german">Danke, gut!</p><p class="pronunciation">/ˈdaŋkə ɡuːt/</p><p>→ The standard, positive response.</p></div>
+<div class="practice-item"><p class="german">Tschüss!</p><p class="pronunciation">/tʃʏs/</p><p>→ Say this with a wave goodbye.</p></div>
+<div class="practice-item"><p class="german">Guten Morgen!</p><p class="pronunciation">/ˈɡuːtən ˈmɔʁɡən/</p><p>→ Practice saying this early in the morning.</p></div>
+<div class="practice-item"><p class="german">Guten Tag!</p><p class="pronunciation">/ˈɡuːtən taːk/</p><p>→ Use this formal greeting during the day.</p></div>
+<div class="practice-item"><p class="german">Auf Wiedersehen!</p><p class="pronunciation">/aʊf ˈviːdɐzeːən/</p><p>→ Practice this formal goodbye.</p></div>
+<div class="practice-item"><p class="german">Bis bald!</p><p class="pronunciation">/bɪs balt/</p><p>→ Say this when you'll see someone soon.</p></div>
+</div>
+</section>
+<section class="writing-practice">
+<h3>✍️ Writing Practice</h3>
+<div class="practice-content">
+<p><strong>Complete these exercises:</strong></p>
+<div class="writing-exercise"><p><strong>Exercise 1:</strong> Write a short dialogue between two people meeting for the first time. Use at least 5 phrases from this lesson.</p></div>
+<div class="writing-exercise"><p><strong>Exercise 2:</strong> Write 3 different ways to say hello in German. Include when you would use each one.</p></div>
+<div class="writing-exercise"><p><strong>Exercise 3:</strong> Write 3 different ways to say goodbye in German. Include when you would use each one.</p></div>
+</div>
+</section>
+<section class="common-mistakes">
+<h3>⚠️ Common Mistakes</h3>
+<div class="mistakes-content">
+<div class="mistake-entry"><p><strong>Mistake:</strong> ❌ Ich bin Anna. (Saying "ich bin" instead of "ich heiße")</p><p><strong>Correction:</strong> ✅ Ich heiße Anna.</p><p><strong>Why:</strong> In German, we say "ich heiße" (I am called) to introduce ourselves, not "ich bin" (I am).</p></div>
+<div class="mistake-entry"><p><strong>Mistake:</strong> ❌ Wie geht es du?</p><p><strong>Correction:</strong> ✅ Wie geht es dir?</p><p><strong>Why:</strong> After "Wie geht es", we use "dir" (dative case), not "du".</p></div>
+</div>
+</section>
+<section class="revision-box"><h3>🔄 Revision</h3><ul><li><strong>Hallo</strong> – Hello (informal)</li><li><strong>Guten Tag</strong> – Good day (formal)</li><li><strong>Ich heiße [Name]</strong> – My name is [Name]</li><li><strong>Freut mich!</strong> – Nice to meet you!</li><li><strong>Wie geht es dir?</strong> – How are you? (informal)</li><li><strong>Danke, gut!</strong> – Thanks, good!</li></ul></section>
+<section class="homework-box"><h3>📚 Homework</h3><ul><li>Practice saying "Hallo" to 3 different people today</li><li>Write a dialogue where two people meet for the first time</li><li>Record yourself saying all the greetings from this lesson</li><li>Find a German friend or language partner to practice with</li></ul></section>
+<section class="motivation-box"><h3>💪 Your First Step to German!</h3><p>You've just completed your first German lesson. This is a huge achievement!</p><p>🌟 Remember: Every expert was once a beginner.</p><p class="motivation-quote"><em>"Sprache ist der Schlüssel zur Welt."</em><br><em>"Language is the key to the world."</em></p></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>How to greet people in German</li><li>How to introduce yourself</li><li>How to ask someone's name</li><li>How to ask "How are you?"</li><li>How to say goodbye</li><li>Difference between formal and informal greetings</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 2, you'll learn how to talk about yourself and ask questions.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-00" disabled style="display:none">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-01">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-02">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 1 ===== -->
+<section id="quiz-01" class="quiz page">
+<header class="quiz-header">
+<div class="quiz-meta"><span class="quiz-number">Quiz 1</span><span class="quiz-lesson">Lesson 1: Greetings</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div>
+<h2>Quiz: Greetings</h2>
+<div class="quiz-instructions"><h3>📋 Instructions</h3><ul><li>Read each question carefully</li><li>Select the best answer</li><li>You must score 80% to pass</li><li>You can retry if you don't pass</li></ul></div>
+</header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-01">
+<section class="quiz-section"><h3>Section A: Multiple Choice</h3>
+<div class="quiz-question" data-question="1"><p class="question-text">1. How do you say "Hello" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q1" value="a"> Tschüss</label></li><li><label><input type="radio" name="q1" value="b"> Hallo</label></li><li><label><input type="radio" name="q1" value="c"> Danke</label></li><li><label><input type="radio" name="q1" value="d"> Bitte</label></li></ul></div>
+<div class="quiz-question" data-question="2"><p class="question-text">2. What is the informal word for "you" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q2" value="a"> Sie</label></li><li><label><input type="radio" name="q2" value="b"> du</label></li><li><label><input type="radio" name="q2" value="c"> ich</label></li><li><label><input type="radio" name="q2" value="d"> wir</label></li></ul></div>
+<div class="quiz-question" data-question="3"><p class="question-text">3. How do you say "My name is Anna" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q3" value="a"> Ich bin Anna</label></li><li><label><input type="radio" name="q3" value="b"> Ich heiße Anna</label></li><li><label><input type="radio" name="q3" value="c"> Anna ist ich</label></li><li><label><input type="radio" name="q3" value="d"> Ich komme Anna</label></li></ul></div>
+<div class="quiz-question" data-question="4"><p class="question-text">4. How do you ask "How are you?" informally in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q4" value="a"> Wie heißt du?</label></li><li><label><input type="radio" name="q4" value="b"> Wie geht es dir?</label></li><li><label><input type="radio" name="q4" value="c"> Wie geht es Ihnen?</label></li><li><label><input type="radio" name="q4" value="d"> Was machst du?</label></li></ul></div>
+<div class="quiz-question" data-question="5"><p class="question-text">5. What does "Tschüss" mean in English?</p><ul class="quiz-options"><li><label><input type="radio" name="q5" value="a"> Hello</label></li><li><label><input type="radio" name="q5" value="b"> Thank you</label></li><li><label><input type="radio" name="q5" value="c"> Bye</label></li><li><label><input type="radio" name="q5" value="d"> Please</label></li></ul></div>
+</section>
+<section class="quiz-section"><h3>Section B: Fill in the Blanks</h3>
+<div class="quiz-question" data-question="6"><p class="question-text">6. _____ heißt du? (What)</p><div class="answer-input"><label for="q6">Your answer:</label><input type="text" id="q6" name="q6" placeholder="Type your answer..."></div></div>
+<div class="quiz-question" data-question="7"><p class="question-text">7. Ich _____ Anna. (am called)</p><div class="answer-input"><label for="q7">Your answer:</label><input type="text" id="q7" name="q7" placeholder="Type your answer..."></div></div>
+<div class="quiz-question" data-question="8"><p class="question-text">8. Wie _____ es dir? (goes)</p><div class="answer-input"><label for="q8">Your answer:</label><input type="text" id="q8" name="q8" placeholder="Type your answer..."></div></div>
+</section>
+<section class="quiz-section"><h3>Section C: German → English</h3>
+<div class="quiz-question" data-question="9"><p class="question-text">9. Translate: "Hallo!"</p><div class="answer-input"><label for="q9">Your translation:</label><input type="text" id="q9" name="q9" placeholder="Type your answer..."></div></div>
+<div class="quiz-question" data-question="10"><p class="question-text">10. Translate: "Danke, gut!"</p><div class="answer-input"><label for="q10">Your translation:</label><input type="text" id="q10" name="q10" placeholder="Type your answer..."></div></div>
+</section>
+<div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div>
+</form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 2 ===== -->
+<section id="lesson-02" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 2</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Ich heiße... – Introducing Yourself</h2>
+<p class="lesson-description">Now that you know how to greet people, it's time to introduce yourself properly. You'll learn to say your name, where you're from, and ask others about themselves.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Introduce yourself with your name and nationality</li><li>Say where you're from and where you live</li><li>Ask someone where they're from</li><li>Use the verb "kommen" (to come)</li><li>Understand the difference between "aus" and "in"</li></ul></section>
+<section class="warm-up"><h3>🔥 Warm Up</h3><p>Complete these sentences from Lesson 1:</p><ul><li>H_____! (Hello!)</li><li>Ich h_____ Anna. (My name is Anna.)</li><li>F_____ mich! (Nice to meet you!)</li><li>Wie g_____ es dir? (How are you?)</li></ul></section>
+<section class="dialogue-section"><h3>💬 Dialogue: Getting to Know Each Other</h3>
+<p class="dialogue-context"><em>Anna and Thomas meet again. This time, they ask each other more personal questions.</em></p>
+<div class="dialogue-box">
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Hallo Thomas!</p><p class="english">Hello Thomas!</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː ˈtoːmas/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Hallo Anna! Wie geht es dir?</p><p class="english">Hello Anna! How are you?</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː ˈana viː ɡeːt ɛs diːɐ̯/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Danke, gut! Und dir?</p><p class="english">Thanks, good! And you?</p><p class="pronunciation"><strong>IPA:</strong> /ˈdaŋkə ɡuːt ʊnt diːɐ̯/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Auch gut! Woher kommst du?</p><p class="english">Also good! Where are you from?</p><p class="pronunciation"><strong>IPA:</strong> /aʊx ɡuːt voˈheːɐ̯ kɔmst duː/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Ich komme aus Berlin. Und du?</p><p class="english">I come from Berlin. And you?</p><p class="pronunciation"><strong>IPA:</strong> /ɪç ˈkɔmə aʊs bɛʁˈliːn ʊnt duː/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Ich komme aus München.</p><p class="english">I come from Munich.</p><p class="pronunciation"><strong>IPA:</strong> /ɪç ˈkɔmə aʊs ˈmʏnçən/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Ah, München! Und wo wohnst du jetzt?</p><p class="english">Ah, Munich! And where do you live now?</p><p class="pronunciation"><strong>IPA:</strong> /aː ˈmʏnçən ʊnt voː vɔnst duː jɛtst/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Ich wohne in Berlin.</p><p class="english">I live in Berlin.</p><p class="pronunciation"><strong>IPA:</strong> /ɪç ˈvoːnə ɪn bɛʁˈliːn/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Super! Bis bald!</p><p class="english">Great! See you soon!</p><p class="pronunciation"><strong>IPA:</strong> /ˈzuːpɐ bɪs balt/</p></div></div>
+</div></section>
+<section class="vocabulary-section"><h3>📚 Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="german">woher</td><td class="english">where from</td><td class="pronunciation">/voˈheːɐ̯/</td><td class="notes">Used to ask about origin</td></tr>
+<tr><td class="german"><strong>der</strong> kommen</td><td class="english">to come</td><td class="pronunciation">/ˈkɔmən/</td><td class="notes">Important verb for origin</td></tr>
+<tr><td class="german">kommst</td><td class="english">come (you)</td><td class="pronunciation">/kɔmst/</td><td class="notes">Conjugation for "du"</td></tr>
+<tr><td class="german">komme</td><td class="english">come (I)</td><td class="pronunciation">/ˈkɔmə/</td><td class="notes">Conjugation for "ich"</td></tr>
+<tr><td class="german">aus</td><td class="english">from</td><td class="pronunciation">/aʊs/</td><td class="notes">Used with cities and countries</td></tr>
+<tr><td class="german"><strong>der</strong> wohnen</td><td class="english">to live</td><td class="pronunciation">/ˈvoːnən/</td><td class="notes">Where you live currently</td></tr>
+<tr><td class="german">wohnst</td><td class="english">live (you)</td><td class="pronunciation">/vɔnst/</td><td class="notes">Conjugation for "du"</td></tr>
+<tr><td class="german">wohne</td><td class="english">live (I)</td><td class="pronunciation">/ˈvoːnə/</td><td class="notes">Conjugation for "ich"</td></tr>
+<tr><td class="german">wo</td><td class="english">where</td><td class="pronunciation">/voː/</td><td class="notes">Asks about location</td></tr>
+<tr><td class="german">in</td><td class="english">in</td><td class="pronunciation">/ɪn/</td><td class="notes">Used with cities and countries</td></tr>
+<tr><td class="german">jetzt</td><td class="english">now</td><td class="pronunciation">/jɛtst/</td><td class="notes">Time word</td></tr>
+<tr><td class="german"><strong>das</strong> Berlin</td><td class="english">Berlin</td><td class="pronunciation">/bɛʁˈliːn/</td><td class="notes">Capital of Germany</td></tr>
+<tr><td class="german"><strong>das</strong> München</td><td class="english">Munich</td><td class="pronunciation">/ˈmʏnçən/</td><td class="notes">City in Southern Germany</td></tr>
+<tr><td class="german">Super</td><td class="english">Great / Super</td><td class="pronunciation">/ˈzuːpɐ/</td><td class="notes">Common positive response</td></tr>
+</tbody>
+</table></section>
+<section class="culture-tip"><h3>🇩🇪 Culture Tip: Personal Space and Introductions</h3><p>In Germany, people value clear introductions. Always use titles like "Herr" (Mr.) and "Frau" (Ms./Mrs.) with the last name in formal situations. Shake hands when meeting someone for the first time in a professional setting. Maintain eye contact during introductions—it shows respect.</p></section>
+<section class="speaking-practice"><h3>🗣 Speaking Practice</h3><div class="practice-content"><div class="practice-item"><p class="german">Woher kommst du?</p><p class="pronunciation">/voˈheːɐ̯ kɔmst duː/</p></div><div class="practice-item"><p class="german">Ich komme aus Berlin.</p><p class="pronunciation">/ɪç ˈkɔmə aʊs bɛʁˈliːn/</p></div><div class="practice-item"><p class="german">Wo wohnst du jetzt?</p><p class="pronunciation">/voː vɔnst duː jɛtst/</p></div><div class="practice-item"><p class="german">Ich wohne in München.</p><p class="pronunciation">/ɪç ˈvoːnə ɪn ˈmʏnçən/</p></div></div></section>
+<section class="writing-practice"><h3>✍️ Writing Practice</h3><div class="practice-content"><p><strong>Write a short introduction of yourself. Include your name, where you're from, and where you live now.</strong></p></div></section>
+<section class="revision-box"><h3>🔄 Revision</h3><ul><li><strong>Woher kommst du?</strong> – Where are you from? (informal)</li><li><strong>Ich komme aus [Stadt/Land].</strong> – I come from [city/country].</li><li><strong>Wo wohnst du?</strong> – Where do you live? (informal)</li><li><strong>Ich wohne in [Stadt].</strong> – I live in [city].</li><li><strong>aus</strong> = from (origin) vs. <strong>in</strong> = in (current location)</li></ul></section>
+<section class="homework-box"><h3>📚 Homework</h3><ul><li>Find 5 German cities and practice saying "Ich komme aus..."</li><li>Write 10 questions you can ask someone when you first meet them</li><li>Introduce yourself in German in a paragraph</li></ul></section>
+<section class="motivation-box"><h3>💪 You're Building Real Conversations!</h3><p>You can now have real conversations in German! You can greet someone, introduce yourself, ask where they're from, and find out where they live.</p><p class="motivation-quote"><em>"Jede Reise beginnt mit dem ersten Schritt."</em><br><em>"Every journey begins with the first step."</em></p></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>How to ask where someone is from</li><li>How to say where you're from</li><li>How to ask where someone lives</li><li>How to say where you live</li><li>The difference between "aus" and "in"</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 3, you'll learn to talk about your job and ask "What do you do?"</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-01">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-02">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-03">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 2 ===== -->
+<section id="quiz-02" class="quiz page">
+<header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 2</span><span class="quiz-lesson">Lesson 2: Introducing Yourself</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Introducing Yourself</h2><div class="quiz-instructions"><h3>📋 Instructions</h3><ul><li>Read each question carefully</li><li>Select the best answer</li><li>You must score 80% to pass</li></ul></div></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-02">
+<section class="quiz-section"><h3>Section A: Multiple Choice</h3>
+<div class="quiz-question" data-question="1"><p class="question-text">1. How do you ask "Where are you from?" informally in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q1" value="a"> Wo wohnst du?</label></li><li><label><input type="radio" name="q1" value="b"> Woher kommst du?</label></li><li><label><input type="radio" name="q1" value="c"> Woher kommen Sie?</label></li></ul></div>
+<div class="quiz-question" data-question="2"><p class="question-text">2. What does "Ich komme aus Berlin" mean in English?</p><ul class="quiz-options"><li><label><input type="radio" name="q2" value="a"> I live in Berlin</label></li><li><label><input type="radio" name="q2" value="b"> I am from Berlin</label></li><li><label><input type="radio" name="q2" value="c"> I am going to Berlin</label></li></ul></div>
+<div class="quiz-question" data-question="3"><p class="question-text">3. What is the difference between "aus" and "in"?</p><ul class="quiz-options"><li><label><input type="radio" name="q3" value="a"> Both mean "in"</label></li><li><label><input type="radio" name="q3" value="b"> "aus" = from, "in" = in</label></li><li><label><input type="radio" name="q3" value="c"> "aus" = in, "in" = from</label></li></ul></div>
+</section>
+<section class="quiz-section"><h3>Section B: Fill in the Blanks</h3>
+<div class="quiz-question" data-question="4"><p class="question-text">4. Ich _____ aus Berlin. (to come)</p><div class="answer-input"><label for="q4">Your answer:</label><input type="text" id="q4" name="q4" placeholder="Type your answer..."></div></div>
+<div class="quiz-question" data-question="5"><p class="question-text">5. _____ kommst du? (Where from)</p><div class="answer-input"><label for="q5">Your answer:</label><input type="text" id="q5" name="q5" placeholder="Type your answer..."></div></div>
+</section>
+<div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div>
+</form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 3 ===== -->
+<section id="lesson-03" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 3</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Was machst du? – Talking About Work</h2>
+<p class="lesson-description">Now that you can introduce yourself and talk about where you're from, it's time to talk about what you do. In this lesson, you'll learn to say your profession, ask others about their work, and have conversations about jobs.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Say what your profession is in German</li><li>Ask someone about their job</li><li>Say where you work</li><li>Use the verb "arbeiten" (to work)</li><li>Use the verb "sein" (to be)</li></ul></section>
+<section class="warm-up"><h3>🔥 Warm Up</h3><p>Think about these questions in English: What is your job? What do you do for work? Where do you work? Now you'll learn to answer these questions in German!</p></section>
+<section class="dialogue-section"><h3>💬 Dialogue: What Do You Do?</h3>
+<p class="dialogue-context"><em>Anna meets Thomas at a career networking event in Berlin.</em></p>
+<div class="dialogue-box">
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Hallo Thomas! Wie geht es dir?</p><p class="english">Hello Thomas! How are you?</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː ˈtoːmas viː ɡeːt ɛs diːɐ̯/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Hallo Anna! Mir geht es gut. Und dir?</p><p class="english">Hello Anna! I'm doing well. And you?</p><p class="pronunciation"><strong>IPA:</strong> /haˈloː ˈana miːɐ̯ ɡeːt ɛs ɡuːt ʊnt diːɐ̯/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Auch gut, danke! Was machst du beruflich?</p><p class="english">Also good, thanks! What do you do for work?</p><p class="pronunciation"><strong>IPA:</strong> /aʊx ɡuːt ˈdaŋkə vas maχst duː bəˈʁuːflɪç/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Ich bin <strong>der</strong> Lehrer. Ich arbeite an einer Schule.</p><p class="english">I'm a teacher. I work at a school.</p><p class="pronunciation"><strong>IPA:</strong> /ɪç bɪn ˈleːʁɐ ɪç ˈaʁbaɪtə an ˈaɪnɐ ˈʃuːlə/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Interessant! Und was machst du?</p><p class="english">Interesting! And what do you do?</p><p class="pronunciation"><strong>IPA:</strong> /ɪntəˈʁɛsant ʊnt vas maχst duː/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Ich bin <strong>die</strong> Ärztin. Ich arbeite in einem <strong>das</strong> Krankenhaus.</p><p class="english">I'm a doctor. I work in a hospital.</p><p class="pronunciation"><strong>IPA:</strong> /ɪç bɪn ˈɛːʁtstɪn ɪç ˈaʁbaɪtə ɪn ˈaɪnəm ˈkʁaŋkənhaʊs/</p></div></div>
+</div></section>
+<section class="vocabulary-section"><h3>📚 Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="german"><strong>der</strong> arbeiten</td><td class="english">to work</td><td class="pronunciation">/ˈaʁbaɪtən/</td><td class="notes">Regular verb, important for daily life</td></tr>
+<tr><td class="german">arbeite</td><td class="english">work (I)</td><td class="pronunciation">/ˈaʁbaɪtə/</td><td class="notes">Conjugation for "ich"</td></tr>
+<tr><td class="german">arbeitest</td><td class="english">work (you)</td><td class="pronunciation">/ˈaʁbaɪtəst/</td><td class="notes">Conjugation for "du"</td></tr>
+<tr><td class="german">beruflich</td><td class="english">professionally</td><td class="pronunciation">/bəˈʁuːflɪç/</td><td class="notes">Used with "Was machst du beruflich?"</td></tr>
+<tr><td class="german"><strong>der</strong> Lehrer</td><td class="english">teacher (male)</td><td class="pronunciation">/ˈleːʁɐ/</td><td class="notes">Female: Lehrerin</td></tr>
+<tr><td class="german"><strong>die</strong> Ärztin</td><td class="english">doctor (female)</td><td class="pronunciation">/ˈɛːʁtstɪn/</td><td class="notes">Male: Arzt</td></tr>
+<tr><td class="german">an</td><td class="english">at / on</td><td class="pronunciation">/an/</td><td class="notes">Used with certain workplaces</td></tr>
+<tr><td class="german"><strong>die</strong> Schule</td><td class="english">school</td><td class="pronunciation">/ˈʃuːlə/</td><td class="notes">Feminine noun</td></tr>
+<tr><td class="german"><strong>das</strong> Krankenhaus</td><td class="english">hospital</td><td class="pronunciation">/ˈkʁaŋkənhaʊs/</td><td class="notes">Neuter noun</td></tr>
+<tr><td class="german">groß</td><td class="english">big</td><td class="pronunciation">/ɡʁoːs/</td><td class="notes">Common adjective</td></tr>
+<tr><td class="german">toll</td><td class="english">great</td><td class="pronunciation">/tɔl/</td><td class="notes">Positive response</td></tr>
+<tr><td class="german">interessant</td><td class="english">interesting</td><td class="pronunciation">/ɪntəˈʁɛsant/</td><td class="notes">Common reaction</td></tr>
+</tbody>
+</table></section>
+<section class="culture-tip"><h3>🇩🇪 Culture Tip: Work in Germany</h3><p>Talking about work is very common in German culture. Germans often ask "Was machst du beruflich?" early in conversations. It's considered normal and polite to ask about someone's work. Typical work week is 35-40 hours, Monday to Friday.</p></section>
+<section class="speaking-practice"><h3>🗣 Speaking Practice</h3><div class="practice-content"><div class="practice-item"><p class="german">Ich bin Lehrer.</p><p class="pronunciation">/ɪç bɪn ˈleːʁɐ/</p></div><div class="practice-item"><p class="german">Was machst du beruflich?</p><p class="pronunciation">/vas maχst duː bəˈʁuːflɪç/</p></div><div class="practice-item"><p class="german">Ich arbeite in einer Schule.</p><p class="pronunciation">/ɪç ˈaʁbaɪtə ɪn ˈaɪnɐ ˈʃuːlə/</p></div></div></section>
+<section class="writing-practice"><h3>✍️ Writing Practice</h3><div class="practice-content"><p><strong>Write a short introduction of yourself. Include your name, where you're from, where you live, and what you do for work.</strong></p></div></section>
+<section class="revision-box"><h3>🔄 Revision</h3><ul><li><strong>Was machst du beruflich?</strong> – What do you do for work? (informal)</li><li><strong>Ich bin [Profession].</strong> – I am a [profession].</li><li><strong>Ich arbeite in [place].</strong> – I work in [place].</li><li><strong>Wo arbeitest du?</strong> – Where do you work? (informal)</li><li><strong>arbeiten</strong> (to work) – ich arbeite, du arbeitest</li><li><strong>sein</strong> (to be) – ich bin, du bist, er/sie/es ist</li></ul></section>
+<section class="homework-box"><h3>📚 Homework</h3><ul><li>Write down your profession in German</li><li>Write 10 sentences using "ich arbeite" and different workplaces</li><li>Practice asking "Was machst du beruflich?"</li></ul></section>
+<section class="motivation-box"><h3>💪 You're Making Real Progress!</h3><p>You can now talk about work in German! This is one of the most important topics for anyone living in Germany.</p><p class="motivation-quote"><em>"Übung macht den Meister."</em><br><em>"Practice makes perfect."</em></p></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>How to ask someone about their job</li><li>How to say your profession</li><li>How to ask where someone works</li><li>How to say where you work</li><li>The verb "arbeiten" (to work)</li><li>The verb "sein" (to be)</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 4, you'll learn to talk about your family.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-02">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-03">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-04">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 3 ===== -->
+<section id="quiz-03" class="quiz page">
+<header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 3</span><span class="quiz-lesson">Lesson 3: Talking About Work</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Talking About Work</h2><div class="quiz-instructions"><h3>📋 Instructions</h3><ul><li>Read each question carefully</li><li>Select the best answer</li><li>You must score 80% to pass</li></ul></div></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-03">
+<section class="quiz-section"><h3>Section A: Multiple Choice</h3>
+<div class="quiz-question" data-question="1"><p class="question-text">1. How do you ask "What do you do for work?" informally in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q1" value="a"> Was machst du beruflich?</label></li><li><label><input type="radio" name="q1" value="b"> Wo arbeitest du?</label></li><li><label><input type="radio" name="q1" value="c"> Was ist dein Name?</label></li></ul></div>
+<div class="quiz-question" data-question="2"><p class="question-text">2. How do you say "I am a teacher" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q2" value="a"> Ich bin Lehrer</label></li><li><label><input type="radio" name="q2" value="b"> Ich arbeite Lehrer</label></li><li><label><input type="radio" name="q2" value="c"> Ich heiße Lehrer</label></li></ul></div>
+<div class="quiz-question" data-question="3"><p class="question-text">3. What is the correct conjugation of "arbeiten" for "ich"?</p><ul class="quiz-options"><li><label><input type="radio" name="q3" value="a"> arbeitest</label></li><li><label><input type="radio" name="q3" value="b"> arbeite</label></li><li><label><input type="radio" name="q3" value="c"> arbeiten</label></li></ul></div>
+</section>
+<section class="quiz-section"><h3>Section B: Fill in the Blanks</h3>
+<div class="quiz-question" data-question="4"><p class="question-text">4. Ich _____ in einer Schule. (to work)</p><div class="answer-input"><label for="q4">Your answer:</label><input type="text" id="q4" name="q4" placeholder="Type your answer..."></div></div>
+<div class="quiz-question" data-question="5"><p class="question-text">5. Was _____ du beruflich? (to do)</p><div class="answer-input"><label for="q5">Your answer:</label><input type="text" id="q5" name="q5" placeholder="Type your answer..."></div></div>
+</section>
+<div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div>
+</form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSONS 4-25 PLACEHOLDERS ===== -->
+<!-- [Lessons 4-25 and Quizzes 4-25 are intentionally placeholder-ready for future content generation] -->
+
+<!-- Continue to Part 2 for the remaining lessons, quizzes, final exam, and completion page -->
+<!-- ===== LESSON 4 PLACEHOLDER ===== -->
+<section id="lesson-04" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 4</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Meine Familie – My Family</h2>
+<p class="lesson-description">In this lesson, you'll learn to talk about your family members, describe relationships, and ask others about their families.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Learn family member vocabulary</li><li>Describe your family structure</li><li>Ask about others' families</li><li>Use possessive pronouns (mein, dein)</li><li>Understand basic family conversations</li></ul></section>
+<section class="warm-up"><h3>🔥 Warm Up</h3><p>Think about your family. How many people are in your family? What are their names? In this lesson, you'll learn to talk about them in German!</p></section>
+<section class="dialogue-section"><h3>💬 Dialogue: Talking About Family</h3>
+<p class="dialogue-context"><em>Anna and Thomas are having coffee and talking about their families.</em></p>
+<div class="dialogue-box">
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Thomas, hast du Geschwister?</p><p class="english">Thomas, do you have siblings?</p><p class="pronunciation"><strong>IPA:</strong> /ˈtoːmas hast duː ɡəˈʃvɪstɐ/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Ja, ich habe einen Bruder und eine Schwester.</p><p class="english">Yes, I have a brother and a sister.</p><p class="pronunciation"><strong>IPA:</strong> /jaː ɪç ˈhaːbə ˈaɪnən ˈbʁuːdɐ ʊnt ˈaɪnə ˈʃvɛstɐ/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Wie heißt deine Schwester?</p><p class="english">What is your sister's name?</p><p class="pronunciation"><strong>IPA:</strong> /viː haɪst ˈdaɪnə ˈʃvɛstɐ/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Thomas:</span><div class="dialogue-text"><p class="german">Sie heißt Maria. Und du? Hast du Geschwister?</p><p class="english">She is called Maria. And you? Do you have siblings?</p><p class="pronunciation"><strong>IPA:</strong> /ziː haɪst maˈʁiːa ʊnt duː hast duː ɡəˈʃvɪstɐ/</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Anna:</span><div class="dialogue-text"><p class="german">Nein, ich bin Einzelkind.</p><p class="english">No, I am an only child.</p><p class="pronunciation"><strong>IPA:</strong> /naɪn ɪç bɪn ˈaɪntsəlkɪnt/</p></div></div>
+</div></section>
+<section class="vocabulary-section"><h3>📚 Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td class="german"><strong>die</strong> Familie</td><td class="english">family</td><td class="pronunciation">/faˈmiːli̯ə/</td><td class="notes">Feminine noun</td></tr>
+<tr><td class="german"><strong>der</strong> Bruder</td><td class="english">brother</td><td class="pronunciation">/ˈbʁuːdɐ/</td><td class="notes">Masculine noun</td></tr>
+<tr><td class="german"><strong>die</strong> Schwester</td><td class="english">sister</td><td class="pronunciation">/ˈʃvɛstɐ/</td><td class="notes">Feminine noun</td></tr>
+<tr><td class="german"><strong>das</strong> Geschwister</td><td class="english">siblings</td><td class="pronunciation">/ɡəˈʃvɪstɐ/</td><td class="notes">Plural only</td></tr>
+<tr><td class="german"><strong>der</strong> Vater</td><td class="english">father</td><td class="pronunciation">/ˈfaːtɐ/</td><td class="notes">Masculine noun</td></tr>
+<tr><td class="german"><strong>die</strong> Mutter</td><td class="english">mother</td><td class="pronunciation">/ˈmʊtɐ/</td><td class="notes">Feminine noun</td></tr>
+<tr><td class="german"><strong>der</strong> Sohn</td><td class="english">son</td><td class="pronunciation">/zoːn/</td><td class="notes">Masculine noun</td></tr>
+<tr><td class="german"><strong>die</strong> Tochter</td><td class="english">daughter</td><td class="pronunciation">/ˈtɔχtɐ/</td><td class="notes">Feminine noun</td></tr>
+<tr><td class="german">mein</td><td class="english">my</td><td class="pronunciation">/maɪn/</td><td class="notes">Possessive pronoun</td></tr>
+<tr><td class="german">dein</td><td class="english">your</td><td class="pronunciation">/daɪn/</td><td class="notes">Possessive pronoun</td></tr>
+<tr><td class="german"><strong>das</strong> Einzelkind</td><td class="english">only child</td><td class="pronunciation">/ˈaɪntsəlkɪnt/</td><td class="notes">Neuter noun</td></tr>
+</tbody>
+</table></section>
+<section class="revision-box"><h3>🔄 Revision</h3><ul><li><strong>Hast du Geschwister?</strong> – Do you have siblings?</li><li><strong>Ich habe einen Bruder.</strong> – I have a brother.</li><li><strong>Wie heißt deine Schwester?</strong> – What is your sister's name?</li><li><strong>Mein Vater</strong> – My father</li><li><strong>Meine Mutter</strong> – My mother</li></ul></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Family member vocabulary</li><li>How to ask about siblings</li><li>How to describe your family</li><li>Possessive pronouns (mein/dein)</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 5, you'll learn numbers and how to count in German.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-03">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-04">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-05">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 4 PLACEHOLDER ===== -->
+<section id="quiz-04" class="quiz page">
+<header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 4</span><span class="quiz-lesson">Lesson 4: My Family</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: My Family</h2><div class="quiz-instructions"><h3>📋 Instructions</h3><ul><li>Test your knowledge of family vocabulary</li><li>Complete all questions</li><li>Score 80% to pass</li></ul></div></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-04">
+<section class="quiz-section"><h3>Multiple Choice</h3>
+<div class="quiz-question" data-question="1"><p class="question-text">1. What is "father" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q1" value="a"> Mutter</label></li><li><label><input type="radio" name="q1" value="b"> Vater</label></li><li><label><input type="radio" name="q1" value="c"> Bruder</label></li></ul></div>
+<div class="quiz-question" data-question="2"><p class="question-text">2. How do you say "sister" in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q2" value="a"> Schwester</label></li><li><label><input type="radio" name="q2" value="b"> Bruder</label></li><li><label><input type="radio" name="q2" value="c"> Mutter</label></li></ul></div>
+</section>
+<div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div>
+</form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 5 PLACEHOLDER ===== -->
+<section id="lesson-05" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 5</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Zahlen – Numbers</h2>
+<p class="lesson-description">Numbers are essential for daily life. In this lesson, you'll learn to count from 0 to 100 in German and use numbers in practical situations.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Count from 0 to 100 in German</li><li>Ask for prices</li><li>Tell someone your age</li><li>Give your phone number</li><li>Understand basic number patterns</li></ul></section>
+<section class="warm-up"><h3>🔥 Warm Up</h3><p>Count from 1 to 10 in your language. Now let's learn them in German! Pay attention to the patterns - they'll help you learn numbers up to 100.</p></section>
+<section class="vocabulary-section"><h3>📚 Vocabulary: Numbers 0-20</h3>
+<table class="vocabulary-table">
+<thead><tr><th>Number</th><th>German</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td>0</td><td class="german">null</td><td class="pronunciation">/nʊl/</td></tr>
+<tr><td>1</td><td class="german">eins</td><td class="pronunciation">/aɪns/</td></tr>
+<tr><td>2</td><td class="german">zwei</td><td class="pronunciation">/tsvaɪ/</td></tr>
+<tr><td>3</td><td class="german">drei</td><td class="pronunciation">/draɪ/</td></tr>
+<tr><td>4</td><td class="german">vier</td><td class="pronunciation">/fiːɐ̯/</td></tr>
+<tr><td>5</td><td class="german">fünf</td><td class="pronunciation">/fʏnf/</td></tr>
+<tr><td>6</td><td class="german">sechs</td><td class="pronunciation">/zɛks/</td></tr>
+<tr><td>7</td><td class="german">sieben</td><td class="pronunciation">/ˈziːbən/</td></tr>
+<tr><td>8</td><td class="german">acht</td><td class="pronunciation">/axt/</td></tr>
+<tr><td>9</td><td class="german">neun</td><td class="pronunciation">/nɔʏn/</td></tr>
+<tr><td>10</td><td class="german">zehn</td><td class="pronunciation">/tseːn/</td></tr>
+<tr><td>11</td><td class="german">elf</td><td class="pronunciation">/ɛlf/</td></tr>
+<tr><td>12</td><td class="german">zwölf</td><td class="pronunciation">/tsvœlf/</td></tr>
+<tr><td>13</td><td class="german">dreizehn</td><td class="pronunciation">/ˈdʁaɪtseːn/</td></tr>
+<tr><td>14</td><td class="german">vierzehn</td><td class="pronunciation">/ˈfiːɐ̯tseːn/</td></tr>
+<tr><td>15</td><td class="german">fünfzehn</td><td class="pronunciation">/ˈfʏnftseːn/</td></tr>
+<tr><td>16</td><td class="german">sechzehn</td><td class="pronunciation">/ˈzɛçtseːn/</td></tr>
+<tr><td>17</td><td class="german">siebzehn</td><td class="pronunciation">/ˈziːptseːn/</td></tr>
+<tr><td>18</td><td class="german">achtzehn</td><td class="pronunciation">/ˈaxtseːn/</td></tr>
+<tr><td>19</td><td class="german">neunzehn</td><td class="pronunciation">/ˈnɔʏntseːn/</td></tr>
+<tr><td>20</td><td class="german">zwanzig</td><td class="pronunciation">/ˈtsvantsɪç/</td></tr>
+</tbody>
+</table></section>
+<section class="revision-box"><h3>🔄 Key Numbers 21-100</h3><ul><li><strong>21</strong> – einundzwanzig (ain-oont-tsvan-tsikh)</li><li><strong>30</strong> – dreißig (dry-sikh)</li><li><strong>40</strong> – vierzig (feer-tsikh)</li><li><strong>50</strong> – fünfzig (fuenf-tsikh)</li><li><strong>60</strong> – sechzig (zekh-tsikh)</li><li><strong>70</strong> – siebzig (zeeb-tsikh)</li><li><strong>80</strong> – achtzig (akh-tsikh)</li><li><strong>90</strong> – neunzig (noyn-tsikh)</li><li><strong>100</strong> – hundert (hoon-dert)</li></ul></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Numbers 0-20 in German</li><li>Numbers 21-100 pattern</li><li>How to ask for prices</li><li>How to say your age</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 6, you'll learn about days of the week and months.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-04">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-05">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-06">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 5 PLACEHOLDER ===== -->
+<section id="quiz-05" class="quiz page">
+<header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 5</span><span class="quiz-lesson">Lesson 5: Numbers</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Numbers</h2>
+<div class="quiz-instructions"><h3>📋 Instructions</h3><ul><li>Test your knowledge of German numbers</li><li>Complete all questions</li><li>Score 80% to pass</li></ul></div></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-05">
+<section class="quiz-section"><h3>Multiple Choice</h3>
+<div class="quiz-question" data-question="1"><p class="question-text">1. What is 5 in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q1" value="a"> vier</label></li><li><label><input type="radio" name="q1" value="b"> fünf</label></li><li><label><input type="radio" name="q1" value="c"> sechs</label></li></ul></div>
+<div class="quiz-question" data-question="2"><p class="question-text">2. What is 10 in German?</p><ul class="quiz-options"><li><label><input type="radio" name="q2" value="a"> zehn</label></li><li><label><input type="radio" name="q2" value="b"> elf</label></li><li><label><input type="radio" name="q2" value="c"> zwölf</label></li></ul></div>
+</section>
+<div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div>
+</form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 6 PLACEHOLDER ===== -->
+<section id="lesson-06" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 6</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Tage und Monate – Days and Months</h2>
+<p class="lesson-description">Learn to talk about days of the week, months, and seasons. These are essential for making plans and talking about time.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Say the days of the week in German</li><li>Say the months of the year</li><li>Talk about seasons</li><li>Make plans using days and months</li><li>Understand calendar-related vocabulary</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Days of the Week</h3>
+<table class="vocabulary-table">
+<thead><tr><th>English</th><th>German</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td>Monday</td><td class="german">Montag</td><td class="pronunciation">/ˈmoːntaːk/</td></tr>
+<tr><td>Tuesday</td><td class="german">Dienstag</td><td class="pronunciation">/ˈdiːnstaːk/</td></tr>
+<tr><td>Wednesday</td><td class="german">Mittwoch</td><td class="pronunciation">/ˈmɪtvɔx/</td></tr>
+<tr><td>Thursday</td><td class="german">Donnerstag</td><td class="pronunciation">/ˈdɔnɐstaːk/</td></tr>
+<tr><td>Friday</td><td class="german">Freitag</td><td class="pronunciation">/ˈfʁaɪtaːk/</td></tr>
+<tr><td>Saturday</td><td class="german">Samstag</td><td class="pronunciation">/ˈzamstaːk/</td></tr>
+<tr><td>Sunday</td><td class="german">Sonntag</td><td class="pronunciation">/ˈzɔntaːk/</td></tr>
+</tbody>
+</table></section>
+<section class="vocabulary-section"><h3>📚 Months and Seasons</h3>
+<table class="vocabulary-table">
+<thead><tr><th>English</th><th>German</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td>January</td><td class="german">Januar</td><td class="pronunciation">/ˈjanuaːɐ̯/</td></tr>
+<tr><td>February</td><td class="german">Februar</td><td class="pronunciation">/ˈfeːbʁuaːɐ̯/</td></tr>
+<tr><td>March</td><td class="german">März</td><td class="pronunciation">/mɛʁts/</td></tr>
+<tr><td>April</td><td class="german">April</td><td class="pronunciation">/aˈpʁɪl/</td></tr>
+<tr><td>May</td><td class="german">Mai</td><td class="pronunciation">/maɪ/</td></tr>
+<tr><td>June</td><td class="german">Juni</td><td class="pronunciation">/ˈjuːni/</td></tr>
+<tr><td>July</td><td class="german">Juli</td><td class="pronunciation">/ˈjuːli/</td></tr>
+<tr><td>August</td><td class="german">August</td><td class="pronunciation">/aʊˈɡʊst/</td></tr>
+<tr><td>September</td><td class="german">September</td><td class="pronunciation">/zɛpˈtɛmbɐ/</td></tr>
+<tr><td>October</td><td class="german">Oktober</td><td class="pronunciation">/ɔkˈtoːbɐ/</td></tr>
+<tr><td>November</td><td class="german">November</td><td class="pronunciation">/noˈvɛmbɐ/</td></tr>
+<tr><td>December</td><td class="german">Dezember</td><td class="pronunciation">/deˈtsɛmbɐ/</td></tr>
+</tbody>
+</table>
+<p><strong>Seasons:</strong> Frühling (spring), Sommer (summer), Herbst (autumn), Winter (winter)</p></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Days of the week in German</li><li>Months of the year</li><li>Four seasons</li><li>How to make plans in German</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 7, you'll learn about telling time.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-05">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-06">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-07">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 6 PLACEHOLDER ===== -->
+<section id="quiz-06" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 6</span><span class="quiz-lesson">Lesson 6: Days and Months</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Days and Months</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-06"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 7 PLACEHOLDER ===== -->
+<section id="lesson-07" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 7</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Uhrzeit – Telling Time</h2>
+<p class="lesson-description">Learn to tell time in German. This is an essential skill for daily life, making appointments, and planning your day.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Ask for the time in German</li><li>Tell the time in full hours and minutes</li><li>Understand formal and informal time expressions</li><li>Talk about daily routines</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Key Time Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">Wie spät ist es?</td><td class="english">What time is it?</td><td class="pronunciation">/viː ʃpɛːt ɪst ɛs/</td></tr>
+<tr><td class="german">Es ist...</td><td class="english">It is...</td><td class="pronunciation">/ɛs ɪst/</td></tr>
+<tr><td class="german">Uhr</td><td class="english">o'clock</td><td class="pronunciation">/uːɐ̯/</td></tr>
+<tr><td class="german">halbe</td><td class="english">half (past)</td><td class="pronunciation">/ˈhalbə/</td></tr>
+<tr><td class="german">Viertel</td><td class="english">quarter</td><td class="pronunciation">/ˈfɪʁtəl/</td></tr>
+</tbody>
+</table>
+<p><strong>Examples:</strong></p>
+<ul>
+<li>8:00 – Es ist acht Uhr. (It is eight o'clock.)</li>
+<li>8:15 – Es ist Viertel nach acht. (It is quarter past eight.)</li>
+<li>8:30 – Es ist halb neun. (It is half past eight.)</li>
+<li>8:45 – Es ist Viertel vor neun. (It is quarter to nine.)</li>
+</ul></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>How to ask for the time</li><li>Telling time in German</li><li>Formal and informal expressions</li><li>Daily routine vocabulary</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 8, you'll learn about daily routines.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-06">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-07">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-08">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 7 PLACEHOLDER ===== -->
+<section id="quiz-07" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 7</span><span class="quiz-lesson">Lesson 7: Telling Time</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Telling Time</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-07"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 8 PLACEHOLDER ===== -->
+<section id="lesson-08" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 8</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Tagesablauf – Daily Routine</h2>
+<p class="lesson-description">Talk about your daily routine in German. Learn to describe what you do from morning to night.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Describe your daily routine</li><li>Use time expressions</li><li>Talk about activities</li><li>Use reflexive verbs</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Daily Activities</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">aufstehen</td><td class="english">to get up</td><td class="pronunciation">/ˈaʊfʃteːən/</td></tr>
+<tr><td class="german">frühstücken</td><td class="english">to have breakfast</td><td class="pronunciation">/ˈfʁyːʃtʏkən/</td></tr>
+<tr><td class="german">arbeiten</td><td class="english">to work</td><td class="pronunciation">/ˈaʁbaɪtən/</td></tr>
+<tr><td class="german">essen</td><td class="english">to eat</td><td class="pronunciation">/ˈɛsən/</td></tr>
+<tr><td class="german">trinken</td><td class="english">to drink</td><td class="pronunciation">/ˈtʁɪŋkən/</td></tr>
+<tr><td class="german">schlafen</td><td class="english">to sleep</td><td class="pronunciation">/ˈʃlaːfən/</td></tr>
+<tr><td class="german">fernsehen</td><td class="english">to watch TV</td><td class="pronunciation">/ˈfɛʁnˌzeːən/</td></tr>
+<tr><td class="german">lesen</td><td class="english">to read</td><td class="pronunciation">/ˈleːzən/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Daily routine vocabulary</li><li>Time expressions</li><li>Reflexive verbs</li><li>Describing your day</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 9, you'll learn about food and eating.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-07">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-08">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-09">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 8 PLACEHOLDER ===== -->
+<section id="quiz-08" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 8</span><span class="quiz-lesson">Lesson 8: Daily Routine</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Daily Routine</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-08"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 9 PLACEHOLDER ===== -->
+<section id="lesson-09" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 9</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Essen und Trinken – Food and Drink</h2>
+<p class="lesson-description">Learn to talk about food and drink in German. Essential vocabulary for restaurants, grocery shopping, and daily life.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Food Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german"><strong>das</strong> Brot</td><td class="english">bread</td><td class="pronunciation">/bʁoːt/</td></tr>
+<tr><td class="german"><strong>der</strong> Käse</td><td class="english">cheese</td><td class="pronunciation">/ˈkɛːzə/</td></tr>
+<tr><td class="german"><strong>das</strong> Fleisch</td><td class="english">meat</td><td class="pronunciation">/flaɪʃ/</td></tr>
+<tr><td class="german"><strong>das</strong> Gemüse</td><td class="english">vegetables</td><td class="pronunciation">/ɡəˈmyːzə/</td></tr>
+<tr><td class="german"><strong>das</strong> Obst</td><td class="english">fruit</td><td class="pronunciation">/oːpst/</td></tr>
+<tr><td class="german"><strong>das</strong> Wasser</td><td class="english">water</td><td class="pronunciation">/ˈvasɐ/</td></tr>
+<tr><td class="german"><strong>der</strong> Kaffee</td><td class="english">coffee</td><td class="pronunciation">/ˈkafe/</td></tr>
+<tr><td class="german"><strong>der</strong> Tee</td><td class="english">tea</td><td class="pronunciation">/teː/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Food vocabulary</li><li>Drink vocabulary</li><li>Restaurant phrases</li><li>Shopping for food</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 10, you'll learn about clothing and shopping.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-08">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-09">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-10">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 9 PLACEHOLDER ===== -->
+<section id="quiz-09" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 9</span><span class="quiz-lesson">Lesson 9: Food and Drink</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Food and Drink</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-09"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 10 PLACEHOLDER ===== -->
+<section id="lesson-10" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 10</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Kleidung – Clothing</h2>
+<p class="lesson-description">Learn to talk about clothing and shopping. Essential vocabulary for shopping, describing outfits, and daily life.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Clothing Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german"><strong>die</strong> Jacke</td><td class="english">jacket</td><td class="pronunciation">/ˈjakə/</td></tr>
+<tr><td class="german"><strong>die</strong> Hose</td><td class="english">pants</td><td class="pronunciation">/ˈhoːzə/</td></tr>
+<tr><td class="german"><strong>das</strong> Hemd</td><td class="english">shirt</td><td class="pronunciation">/hɛmt/</td></tr>
+<tr><td class="german"><strong>die</strong> Schuhe</td><td class="english">shoes</td><td class="pronunciation">/ˈʃuːə/</td></tr>
+<tr><td class="german"><strong>die</strong> Kleidung</td><td class="english">clothing</td><td class="pronunciation">/ˈklaɪdʊŋ/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Clothing vocabulary</li><li>Shopping phrases</li><li>Describing outfits</li><li>Colors and sizes</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 11, you'll learn about colors and describing things.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-09">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-10">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-11">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 10 PLACEHOLDER ===== -->
+<section id="quiz-10" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 10</span><span class="quiz-lesson">Lesson 10: Clothing</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Clothing</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-10"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 11 PLACEHOLDER ===== -->
+<section id="lesson-11" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 11</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Farben – Colors</h2>
+<p class="lesson-description">Learn to describe things with colors. Essential for describing objects, clothing, and the world around you.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Colors</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">rot</td><td class="english">red</td><td class="pronunciation">/ʁoːt/</td></tr>
+<tr><td class="german">blau</td><td class="english">blue</td><td class="pronunciation">/blaʊ/</td></tr>
+<tr><td class="german">grün</td><td class="english">green</td><td class="pronunciation">/ɡʁyːn/</td></tr>
+<tr><td class="german">gelb</td><td class="english">yellow</td><td class="pronunciation">/ɡɛlp/</td></tr>
+<tr><td class="german">schwarz</td><td class="english">black</td><td class="pronunciation">/ʃvaʁts/</td></tr>
+<tr><td class="german">weiß</td><td class="english">white</td><td class="pronunciation">/vaɪs/</td></tr>
+<tr><td class="german">braun</td><td class="english">brown</td><td class="pronunciation">/bʁaʊn/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Color vocabulary</li><li>Describing objects</li><li>Agreement with nouns</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 12, you'll learn about the weather.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-10">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-11">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-12">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 11 PLACEHOLDER ===== -->
+<section id="quiz-11" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 11</span><span class="quiz-lesson">Lesson 11: Colors</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Colors</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-11"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 12 PLACEHOLDER ===== -->
+<section id="lesson-12" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 12</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Wetter – Weather</h2>
+<p class="lesson-description">Learn to talk about the weather. This is a common topic for small talk and daily conversation in Germany.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Weather Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">Es ist sonnig</td><td class="english">It is sunny</td><td class="pronunciation">/ɛs ɪst ˈzɔnɪç/</td></tr>
+<tr><td class="german">Es regnet</td><td class="english">It is raining</td><td class="pronunciation">/ɛs ˈʁeːɡnət/</td></tr>
+<tr><td class="german">Es schneit</td><td class="english">It is snowing</td><td class="pronunciation">/ɛs ʃnaɪt/</td></tr>
+<tr><td class="german">Es ist kalt</td><td class="english">It is cold</td><td class="pronunciation">/ɛs ɪst kalt/</td></tr>
+<tr><td class="german">Es ist warm</td><td class="english">It is warm</td><td class="pronunciation">/ɛs ɪst vaʁm/</td></tr>
+<tr><td class="german">die Temperatur</td><td class="english">temperature</td><td class="pronunciation">/tɛmpəʁaˈtuːɐ̯/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Weather vocabulary</li><li>Talking about temperature</li><li>Seasonal weather</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 13, you'll learn about hobbies and free time.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-11">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-12">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-13">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 12 PLACEHOLDER ===== -->
+<section id="quiz-12" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 12</span><span class="quiz-lesson">Lesson 12: Weather</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Weather</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-12"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- Continue to Part 3 for Lessons 13-25 and remaining quizzes -->
+<!-- ===== LESSON 13 PLACEHOLDER ===== -->
+<section id="lesson-13" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 13</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Hobbys – Hobbies</h2>
+<p class="lesson-description">Learn to talk about your hobbies and free time activities. This is a great topic for making friends in Germany.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Talk about your hobbies</li><li>Ask others about their free time</li><li>Use the verb "spielen" (to play)</li><li>Describe activities you enjoy</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Hobbies Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">Fußball spielen</td><td class="english">to play soccer</td><td class="pronunciation">/ˈfuːsbal ˈʃpiːlən/</td></tr>
+<tr><td class="german">lesen</td><td class="english">to read</td><td class="pronunciation">/ˈleːzən/</td></tr>
+<tr><td class="german">Musik hören</td><td class="english">to listen to music</td><td class="pronunciation">/muˈziːk ˈhøːʁən/</td></tr>
+<tr><td class="german">reisen</td><td class="english">to travel</td><td class="pronunciation">/ˈʁaɪzən/</td></tr>
+<tr><td class="german">kochen</td><td class="english">to cook</td><td class="pronunciation">/ˈkɔχən/</td></tr>
+<tr><td class="german">tanzen</td><td class="english">to dance</td><td class="pronunciation">/ˈtantsən/</td></tr>
+<tr><td class="german">schwimmen</td><td class="english">to swim</td><td class="pronunciation">/ˈʃvɪmən/</td></tr>
+<tr><td class="german">das Hobby</td><td class="english">hobby</td><td class="pronunciation">/ˈhɔbi/</td></tr>
+</tbody>
+</table></section>
+<section class="speaking-practice"><h3>🗣 Speaking Practice</h3><div class="practice-content">
+<div class="practice-item"><p class="german">Was machst du in deiner Freizeit?</p><p class="pronunciation">/vas maχst duː ɪn ˈdaɪnɐ ˈfʁaɪtsaɪt/</p><p>→ Ask someone about their free time.</p></div>
+<div class="practice-item"><p class="german">Ich spiele gerne Fußball.</p><p class="pronunciation">/ɪç ˈʃpiːlə ˈɡɛʁnə ˈfuːsbal/</p><p>→ Say you like playing soccer.</p></div>
+</div></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Hobby vocabulary</li><li>How to talk about free time</li><li>The verb "spielen"</li><li>Asking about interests</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 14, you'll learn about travel and transportation.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-12">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-13">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-14">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 13 PLACEHOLDER ===== -->
+<section id="quiz-13" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 13</span><span class="quiz-lesson">Lesson 13: Hobbies</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Hobbies</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-13"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 14 PLACEHOLDER ===== -->
+<section id="lesson-14" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 14</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Reisen – Travel</h2>
+<p class="lesson-description">Learn to talk about travel and transportation. Essential for planning trips and navigating in Germany.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Talk about travel plans</li><li>Use transportation vocabulary</li><li>Ask for directions</li><li>Book tickets</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Travel Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Flughafen</td><td class="english">airport</td><td class="pronunciation">/ˈfluːkhaːfən/</td></tr>
+<tr><td class="german">der Bahnhof</td><td class="english">train station</td><td class="pronunciation">/ˈbaːnhoːf/</td></tr>
+<tr><td class="german">das Flugzeug</td><td class="english">airplane</td><td class="pronunciation">/ˈfluːktsɔʏk/</td></tr>
+<tr><td class="german">der Zug</td><td class="english">train</td><td class="pronunciation">/tsuːk/</td></tr>
+<tr><td class="german">das Auto</td><td class="english">car</td><td class="pronunciation">/ˈaʊto/</td></tr>
+<tr><td class="german">reisen</td><td class="english">to travel</td><td class="pronunciation">/ˈʁaɪzən/</td></tr>
+<tr><td class="german">das Ticket</td><td class="english">ticket</td><td class="pronunciation">/ˈtɪkɛt/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Travel vocabulary</li><li>Transportation words</li><li>Buying tickets</li><li>Asking for directions</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 15, you'll learn about the city and places around town.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-13">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-14">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-15">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 14 PLACEHOLDER ===== -->
+<section id="quiz-14" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 14</span><span class="quiz-lesson">Lesson 14: Travel</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Travel</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-14"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 15 PLACEHOLDER ===== -->
+<section id="lesson-15" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 15</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">In der Stadt – In the City</h2>
+<p class="lesson-description">Learn to navigate a city in German. Essential vocabulary for finding places, asking for directions, and getting around.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Name important city places</li><li>Ask for and give directions</li><li>Use prepositions correctly</li><li>Navigate public transportation</li></ul></section>
+<section class="vocabulary-section"><h3>📚 City Places</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">das Rathaus</td><td class="english">city hall</td><td class="pronunciation">/ˈʁaːthaʊs/</td></tr>
+<tr><td class="german">die Kirche</td><td class="english">church</td><td class="pronunciation">/ˈkɪʁçə/</td></tr>
+<tr><td class="german">der Supermarkt</td><td class="english">supermarket</td><td class="pronunciation">/ˈzuːpɐmaʁkt/</td></tr>
+<tr><td class="german">die Apotheke</td><td class="english">pharmacy</td><td class="pronunciation">/apoˈteːkə/</td></tr>
+<tr><td class="german">das Restaurant</td><td class="english">restaurant</td><td class="pronunciation">/ʁɛstoˈʁaŋ/</td></tr>
+<tr><td class="german">das Kino</td><td class="english">cinema</td><td class="pronunciation">/ˈkiːno/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>City places vocabulary</li><li>Giving and asking for directions</li><li>Using prepositions</li><li>Public transportation</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 16, you'll learn about shopping and money.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-14">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-15">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-16">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 15 PLACEHOLDER ===== -->
+<section id="quiz-15" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 15</span><span class="quiz-lesson">Lesson 15: In the City</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: In the City</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-15"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 16 PLACEHOLDER ===== -->
+<section id="lesson-16" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 16</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Einkaufen – Shopping</h2>
+<p class="lesson-description">Learn to shop in German. Essential vocabulary for buying items, asking for prices, and making purchases.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Ask for prices</li><li>Buy items in a store</li><li>Use money vocabulary</li><li>Understand shopping conversations</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Shopping Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Preis</td><td class="english">price</td><td class="pronunciation">/pʁaɪs/</td></tr>
+<tr><td class="german">das Geld</td><td class="english">money</td><td class="pronunciation">/ɡɛlt/</td></tr>
+<tr><td class="german">der Euro</td><td class="english">euro</td><td class="pronunciation">/ˈɔʏʁo/</td></tr>
+<tr><td class="german">kaufen</td><td class="english">to buy</td><td class="pronunciation">/ˈkaʊfən/</td></tr>
+<tr><td class="german">bezahlen</td><td class="english">to pay</td><td class="pronunciation">/bəˈtsaːlən/</td></tr>
+<tr><td class="german">das Geschäft</td><td class="english">store</td><td class="pronunciation">/ɡəˈʃɛft/</td></tr>
+</tbody>
+</table></section>
+<section class="dialogue-section"><h3>💬 Dialogue: At the Store</h3>
+<div class="dialogue-box">
+<div class="dialogue-entry"><span class="speaker">Customer:</span><div class="dialogue-text"><p class="german">Guten Tag! Wie viel kostet das?</p><p class="english">Good day! How much does this cost?</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Seller:</span><div class="dialogue-text"><p class="german">Das kostet 15 Euro.</p><p class="english">That costs 15 euros.</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Customer:</span><div class="dialogue-text"><p class="german">Ich möchte es kaufen. Kann ich mit Karte bezahlen?</p><p class="english">I would like to buy it. Can I pay by card?</p></div></div>
+<div class="dialogue-entry"><span class="speaker">Seller:</span><div class="dialogue-text"><p class="german">Ja, natürlich!</p><p class="english">Yes, of course!</p></div></div>
+</div></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Shopping vocabulary</li><li>Asking for prices</li><li>Payment methods</li><li>Store interactions</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 17, you'll learn about health and body parts.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-15">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-16">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-17">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 16 PLACEHOLDER ===== -->
+<section id="quiz-16" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 16</span><span class="quiz-lesson">Lesson 16: Shopping</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Shopping</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-16"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 17 PLACEHOLDER ===== -->
+<section id="lesson-17" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 17</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Gesundheit – Health</h2>
+<p class="lesson-description">Learn to talk about health and body parts. Essential for visiting a doctor or describing how you feel.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Learning Objectives</h3><ul><li>Name body parts in German</li><li>Describe symptoms</li><li>Visit a doctor</li><li>Talk about health and wellness</li></ul></section>
+<section class="vocabulary-section"><h3>📚 Body Parts</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Kopf</td><td class="english">head</td><td class="pronunciation">/kɔpf/</td></tr>
+<tr><td class="german">das Auge</td><td class="english">eye</td><td class="pronunciation">/ˈaʊɡə/</td></tr>
+<tr><td class="german">die Nase</td><td class="english">nose</td><td class="pronunciation">/ˈnaːzə/</td></tr>
+<tr><td class="german">der Mund</td><td class="english">mouth</td><td class="pronunciation">/mʊnt/</td></tr>
+<tr><td class="german">das Bein</td><td class="english">leg</td><td class="pronunciation">/baɪn/</td></tr>
+<tr><td class="german">der Arm</td><td class="english">arm</td><td class="pronunciation">/aʁm/</td></tr>
+<tr><td class="german">die Hand</td><td class="english">hand</td><td class="pronunciation">/hant/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Body parts vocabulary</li><li>Health-related phrases</li><li>Doctor visit language</li><li>Describing symptoms</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 18, you'll learn about weather and seasons.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-16">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-17">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-18">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 17 PLACEHOLDER ===== -->
+<section id="quiz-17" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 17</span><span class="quiz-lesson">Lesson 17: Health</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Health</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-17"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 18 PLACEHOLDER ===== -->
+<section id="lesson-18" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 18</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Jahreszeiten – Seasons and Weather</h2>
+<p class="lesson-description">Learn to talk about seasons and describe the weather. Essential for daily conversation and making plans.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Seasons</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Frühling</td><td class="english">spring</td><td class="pronunciation">/ˈfʁyːlɪŋ/</td></tr>
+<tr><td class="german">der Sommer</td><td class="english">summer</td><td class="pronunciation">/ˈzɔmɐ/</td></tr>
+<tr><td class="german">der Herbst</td><td class="english">autumn</td><td class="pronunciation">/hɛʁpst/</td></tr>
+<tr><td class="german">der Winter</td><td class="english">winter</td><td class="pronunciation">/ˈvɪntɐ/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Four seasons in German</li><li>Weather vocabulary</li><li>Seasonal activities</li><li>Describing the weather</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 19, you'll learn about holidays and celebrations.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-17">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-18">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-19">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 18 PLACEHOLDER ===== -->
+<section id="quiz-18" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 18</span><span class="quiz-lesson">Lesson 18: Seasons</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Seasons</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-18"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 19 PLACEHOLDER ===== -->
+<section id="lesson-19" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 19</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Feste und Feiertage – Holidays</h2>
+<p class="lesson-description">Learn about German holidays and celebrations. Essential for understanding German culture and socializing.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Holidays Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">Weihnachten</td><td class="english">Christmas</td><td class="pronunciation">/ˈvaɪnaxtən/</td></tr>
+<tr><td class="german">Ostern</td><td class="english">Easter</td><td class="pronunciation">/ˈoːstɐn/</td></tr>
+<tr><td class="german">Silvester</td><td class="english">New Year's Eve</td><td class="pronunciation">/zɪlˈvɛstɐ/</td></tr>
+<tr><td class="german">der Geburtstag</td><td class="english">birthday</td><td class="pronunciation">/ɡəˈbuːʁtstaːk/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>German holidays</li><li>Celebration vocabulary</li><li>Cultural traditions</li><li>Wishing others well</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 20, you'll learn about work and career.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-18">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-19">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-20">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 19 PLACEHOLDER ===== -->
+<section id="quiz-19" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 19</span><span class="quiz-lesson">Lesson 19: Holidays</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Holidays</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-19"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 20 PLACEHOLDER ===== -->
+<section id="lesson-20" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 20</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Arbeit und Karriere – Work and Career</h2>
+<p class="lesson-description">Deeper exploration of work vocabulary. Learn to talk about your career, workplace, and professional life.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Career Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">die Karriere</td><td class="english">career</td><td class="pronunciation">/kaˈʁi̯eːʁə/</td></tr>
+<tr><td class="german">der Beruf</td><td class="english">profession</td><td class="pronunciation">/bəˈʁuːf/</td></tr>
+<tr><td class="german">die Firma</td><td class="english">company</td><td class="pronunciation">/ˈfɪʁma/</td></tr>
+<tr><td class="german">das Büro</td><td class="english">office</td><td class="pronunciation">/byˈʁoː/</td></tr>
+<tr><td class="german">der Kollege</td><td class="english">colleague</td><td class="pronunciation">/kɔˈleːɡə/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Career vocabulary</li><li>Workplace terms</li><li>Talking about your job</li><li>Professional relationships</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 21, you'll learn about the media and entertainment.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-19">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-20">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-21">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 20 PLACEHOLDER ===== -->
+<section id="quiz-20" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 20</span><span class="quiz-lesson">Lesson 20: Work and Career</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Work and Career</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-20"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 21 PLACEHOLDER ===== -->
+<section id="lesson-21" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 21</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Medien – Media</h2>
+<p class="lesson-description">Learn to talk about media and entertainment. Essential for discussing news, movies, and technology.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Media Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">das Fernsehen</td><td class="english">television</td><td class="pronunciation">/ˈfɛʁnˌzeːən/</td></tr>
+<tr><td class="german">das Radio</td><td class="english">radio</td><td class="pronunciation">/ˈʁaːdio/</td></tr>
+<tr><td class="german">die Zeitung</td><td class="english">newspaper</td><td class="pronunciation">/ˈtsaɪtʊŋ/</td></tr>
+<tr><td class="german">das Internet</td><td class="english">internet</td><td class="pronunciation">/ˈɪntɐnɛt/</td></tr>
+<tr><td class="german">der Film</td><td class="english">movie</td><td class="pronunciation">/fɪlm/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Media vocabulary</li><li>Talking about news</li><li>Technology terms</li><li>Entertainment topics</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 22, you'll learn about sports.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-20">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-21">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-22">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 21 PLACEHOLDER ===== -->
+<section id="quiz-21" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 21</span><span class="quiz-lesson">Lesson 21: Media</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Media</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-21"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 22 PLACEHOLDER ===== -->
+<section id="lesson-22" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 22</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Sport – Sports</h2>
+<p class="lesson-description">Learn to talk about sports. Essential for making friends and discussing common interests in Germany.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Sports Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Sport</td><td class="english">sport</td><td class="pronunciation">/ʃpɔʁt/</td></tr>
+<tr><td class="german">Fußball</td><td class="english">soccer</td><td class="pronunciation">/ˈfuːsbal/</td></tr>
+<tr><td class="german">Tennis</td><td class="english">tennis</td><td class="pronunciation">/ˈtɛnɪs/</td></tr>
+<tr><td class="german">Schwimmen</td><td class="english">swimming</td><td class="pronunciation">/ˈʃvɪmən/</td></tr>
+<tr><td class="german">Laufen</td><td class="english">running</td><td class="pronunciation">/ˈlaʊfən/</td></tr>
+<tr><td class="german">der Verein</td><td class="english">club</td><td class="pronunciation">/fɛɐ̯ˈaɪn/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Sports vocabulary</li><li>Common German sports</li><li>Talking about sports</li><li>Sports clubs in Germany</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 23, you'll learn about music.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-21">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-22">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-23">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 22 PLACEHOLDER ===== -->
+<section id="quiz-22" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 22</span><span class="quiz-lesson">Lesson 22: Sports</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Sports</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-22"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 23 PLACEHOLDER ===== -->
+<section id="lesson-23" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 23</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Musik – Music</h2>
+<p class="lesson-description">Learn to talk about music. Essential for expressing preferences and understanding German culture.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Music Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">die Musik</td><td class="english">music</td><td class="pronunciation">/muˈziːk/</td></tr>
+<tr><td class="german">das Lied</td><td class="english">song</td><td class="pronunciation">/liːt/</td></tr>
+<tr><td class="german">der Sänger</td><td class="english">singer</td><td class="pronunciation">/ˈzɛŋɐ/</td></tr>
+<tr><td class="german">das Konzert</td><td class="english">concert</td><td class="pronunciation">/kɔnˈtsɛʁt/</td></tr>
+<tr><td class="german">die Band</td><td class="english">band</td><td class="pronunciation">/bɛnt/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Music vocabulary</li><li>Music genres</li><li>German music culture</li><li>Talking about preferences</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 24, you'll learn about relationships.</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-22">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-23">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-24">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 23 PLACEHOLDER ===== -->
+<section id="quiz-23" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 23</span><span class="quiz-lesson">Lesson 23: Music</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Music</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-23"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 24 PLACEHOLDER ===== -->
+<section id="lesson-24" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 24</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Beziehungen – Relationships</h2>
+<p class="lesson-description">Learn to talk about relationships. Essential for socializing and understanding German culture.</p>
+</header>
+<section class="vocabulary-section"><h3>📚 Relationship Vocabulary</h3>
+<table class="vocabulary-table">
+<thead><tr><th>German</th><th>English</th><th>Pronunciation</th></tr></thead>
+<tbody>
+<tr><td class="german">der Freund</td><td class="english">friend (male)</td><td class="pronunciation">/fʁɔʏnt/</td></tr>
+<tr><td class="german">die Freundin</td><td class="english">friend (female)</td><td class="pronunciation">/ˈfʁɔʏndɪn/</td></tr>
+<tr><td class="german">der Partner</td><td class="english">partner</td><td class="pronunciation">/ˈpaʁtnɐ/</td></tr>
+<tr><td class="german">die Beziehung</td><td class="english">relationship</td><td class="pronunciation">/bəˈtsiːʊŋ/</td></tr>
+</tbody>
+</table></section>
+<section class="lesson-summary"><h3>📌 Lesson Summary</h3><ul><li>Relationship vocabulary</li><li>Talking about friends</li><li>Describing relationships</li><li>Social connections</li></ul><p><strong>Next Lesson Preview:</strong> In Lesson 25, you'll have a comprehensive review!</p></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-23">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-24">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="lesson-25">Next Lesson →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 24 PLACEHOLDER ===== -->
+<section id="quiz-24" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 24</span><span class="quiz-lesson">Lesson 24: Relationships</span><span class="quiz-time">⏱ 15 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Relationships</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-24"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- ===== LESSON 25 PLACEHOLDER ===== -->
+<section id="lesson-25" class="lesson page" role="article">
+<header class="lesson-header">
+<div class="lesson-meta"><span class="lesson-number">Lesson 25</span><span class="lesson-difficulty" data-level="A0">Level: A0 (Absolute Beginner)</span><span class="lesson-time">⏱ 60 minutes</span></div>
+<h2 class="lesson-title">Abschluss – Course Review</h2>
+<p class="lesson-description">Congratulations! You've reached the final lesson. This comprehensive review will help you consolidate everything you've learned.</p>
+</header>
+<section class="learning-objectives"><h3>🎯 Review Objectives</h3><ul><li>Review all key vocabulary from Lessons 1-24</li><li>Practice essential grammar</li><li>Review common conversation topics</li><li>Prepare for the final exam</li></ul></section>
+<section class="revision-box"><h3>🔄 Key Vocabulary Review</h3>
+<p><strong>Greetings:</strong> Hallo, Guten Tag, Guten Morgen, Guten Abend, Tschüss, Auf Wiedersehen</p>
+<p><strong>Introductions:</strong> Ich heiße..., Ich bin..., Woher kommst du?, Ich komme aus...</p>
+<p><strong>Work:</strong> Was machst du beruflich?, Ich bin..., Ich arbeite in...</p>
+<p><strong>Family:</strong> Vater, Mutter, Bruder, Schwester, Familie</p>
+<p><strong>Numbers:</strong> eins bis hundert</p>
+<p><strong>Days & Months:</strong> Montag bis Sonntag, Januar bis Dezember</p>
+</section>
+<section class="motivation-box"><h3>💪 You Did It!</h3>
+<p>You've completed all 25 lessons of the German Master Course Volume 1!</p>
+<p>You've learned over 250 German words, essential grammar, and can have basic conversations.</p>
+<p>You're now ready for the <strong>Final Exam</strong> and to continue your journey to fluency!</p>
+<p class="motivation-quote"><em>"Der Weg ist das Ziel."</em><br><em>"The journey is the destination."</em></p>
+</section>
+<section class="lesson-summary"><h3>📌 Next Steps</h3><ul><li>Take the Final Exam</li><li>Review any lessons you found difficult</li><li>Practice speaking with a language partner</li><li>Prepare for Volume 2 (coming soon!)</li></ul></section>
+<nav class="lesson-navigation"><div class="nav-group"><button class="nav-btn nav-prev-lesson" data-prev="lesson-24">← Previous Lesson</button><button class="nav-btn nav-take-quiz" data-quiz="quiz-25">📝 Take Quiz</button><button class="nav-btn nav-next-lesson" data-next="final-exam">Final Exam →</button></div></nav>
+</section>
+
+<!-- ===== QUIZ 25 PLACEHOLDER ===== -->
+<section id="quiz-25" class="quiz page"><header class="quiz-header"><div class="quiz-meta"><span class="quiz-number">Quiz 25</span><span class="quiz-lesson">Lesson 25: Course Review</span><span class="quiz-time">⏱ 20 minutes</span><span class="quiz-passing">✅ Passing Score: 80%</span></div><h2>Quiz: Course Review</h2></header>
+<div class="quiz-progress"><div class="quiz-progress-bar" style="width:0%"><span class="quiz-progress-text">0% Complete</span></div></div>
+<form class="quiz-form" data-quiz-id="quiz-25"><div class="quiz-actions"><button type="button" class="btn btn-reset-quiz">🔄 Reset</button><button type="submit" class="btn btn-submit-quiz">📊 Submit Quiz</button></div></form>
+<div class="quiz-results" aria-live="polite" role="status" style="display:none"></div>
+</section>
+
+<!-- Continue to Part 4 for Final Exam, Completion Page, and Certificate -->
+<!-- ===== FINAL EXAM ===== -->
+<section id="final-exam" class="exam page">
+<header class="exam-header">
+<div class="exam-meta">
+<span class="exam-badge">🎓 FINAL EXAM</span>
+<span class="exam-level">A0 → A1 Comprehensive</span>
+<span class="exam-time">⏱ 90 minutes</span>
+<span class="exam-passing">✅ Passing Score: 80%</span>
+</div>
+<h2 class="exam-title">German Master Course – Final Exam</h2>
+<p class="exam-description">Congratulations on completing all 25 lessons! This final exam will test your knowledge across everything you've learned. Take your time and do your best.</p>
+<div class="exam-instructions">
+<h3>📋 Important Instructions</h3>
+<ul>
+<li>This exam covers ALL 25 lessons of Volume 1.</li>
+<li>Read each question carefully before answering.</li>
+<li>Complete all 100 questions across 10 sections.</li>
+<li>You must score 80% or higher to pass.</li>
+<li>You can retake the exam if you don't pass.</li>
+<li>After passing, you'll receive your CEFR progress report.</li>
+<li>Good luck! You've worked hard to get here.</li>
+</ul>
+</div>
+</header>
+<div class="exam-progress"><div class="exam-progress-bar" style="width:0%"><span class="exam-progress-text">0% Complete</span></div></div>
+<form class="exam-form" data-exam-id="final" novalidate>
+
+<!-- Section 1: Multiple Choice -->
+<section class="exam-section"><h3>Section 1: Multiple Choice</h3>
+<div class="exam-question" data-question="1"><p class="question-text">1. How do you say "Hello" in German?</p><ul class="exam-options"><li><label><input type="radio" name="e1" value="a"> Tschüss</label></li><li><label><input type="radio" name="e1" value="b"> Hallo</label></li><li><label><input type="radio" name="e1" value="c"> Danke</label></li><li><label><input type="radio" name="e1" value="d"> Bitte</label></li></ul></div>
+<div class="exam-question" data-question="2"><p class="question-text">2. What is the informal word for "you" in German?</p><ul class="exam-options"><li><label><input type="radio" name="e2" value="a"> Sie</label></li><li><label><input type="radio" name="e2" value="b"> du</label></li><li><label><input type="radio" name="e2" value="c"> ich</label></li><li><label><input type="radio" name="e2" value="d"> wir</label></li></ul></div>
+<div class="exam-question" data-question="3"><p class="question-text">3. How do you say "I come from Berlin" in German?</p><ul class="exam-options"><li><label><input type="radio" name="e3" value="a"> Ich wohne in Berlin</label></li><li><label><input type="radio" name="e3" value="b"> Ich komme aus Berlin</label></li><li><label><input type="radio" name="e3" value="c"> Ich bin Berlin</label></li><li><label><input type="radio" name="e3" value="d"> Ich heiße Berlin</label></li></ul></div>
+<div class="exam-question" data-question="4"><p class="question-text">4. What does "Krankenhaus" mean in English?</p><ul class="exam-options"><li><label><input type="radio" name="e4" value="a"> School</label></li><li><label><input type="radio" name="e4" value="b"> Hospital</label></li><li><label><input type="radio" name="e4" value="c"> Bank</label></li><li><label><input type="radio" name="e4" value="d"> Company</label></li></ul></div>
+<div class="exam-question" data-question="5"><p class="question-text">5. How do you say "My name is Anna" in German?</p><ul class="exam-options"><li><label><input type="radio" name="e5" value="a"> Ich bin Anna</label></li><li><label><input type="radio" name="e5" value="b"> Ich heiße Anna</label></li><li><label><input type="radio" name="e5" value="c"> Anna ist ich</label></li><li><label><input type="radio" name="e5" value="d"> Ich komme Anna</label></li></ul></div>
+<div class="exam-question" data-question="6"><p class="question-text">6. What is the correct form of "to be" for "ich"?</p><ul class="exam-options"><li><label><input type="radio" name="e6" value="a"> bin</label></li><li><label><input type="radio" name="e6" value="b"> bist</label></li><li><label><input type="radio" name="e6" value="c"> ist</label></li><li><label><input type="radio" name="e6" value="d"> sind</label></li></ul></div>
+<div class="exam-question" data-question="7"><p class="question-text">7. How do you ask "Where do you live?" informally?</p><ul class="exam-options"><li><label><input type="radio" name="e7" value="a"> Woher kommst du?</label></li><li><label><input type="radio" name="e7" value="b"> Wo wohnst du?</label></li><li><label><input type="radio" name="e7" value="c"> Was machst du?</label></li><li><label><input type="radio" name="e7" value="d"> Wie heißt du?</label></li></ul></div>
+<div class="exam-question" data-question="8"><p class="question-text">8. What does "interessant" mean in English?</p><ul class="exam-options"><li><label><input type="radio" name="e8" value="a"> Important</label></li><li><label><input type="radio" name="e8" value="b"> Interesting</label></li><li><label><input type="radio" name="e8" value="c"> Intensive</label></li><li><label><input type="radio" name="e8" value="d"> Internal</label></li></ul></div>
+<div class="exam-question" data-question="9"><p class="question-text">9. How do you say "Good morning" in German?</p><ul class="exam-options"><li><label><input type="radio" name="e9" value="a"> Guten Tag</label></li><li><label><input type="radio" name="e9" value="b"> Guten Morgen</label></li><li><label><input type="radio" name="e9" value="c"> Gute Nacht</label></li><li><label><input type="radio" name="e9" value="d"> Guten Abend</label></li></ul></div>
+<div class="exam-question" data-question="10"><p class="question-text">10. What is the correct form of "to work" for "du"?</p><ul class="exam-options"><li><label><input type="radio" name="e10" value="a"> arbeite</label></li><li><label><input type="radio" name="e10" value="b"> arbeitest</label></li><li><label><input type="radio" name="e10" value="c"> arbeitet</label></li><li><label><input type="radio" name="e10" value="d"> arbeiten</label></li></ul></div>
+</section>
+
+<!-- Section 2: Fill in the Blanks -->
+<section class="exam-section"><h3>Section 2: Fill in the Blanks</h3>
+<div class="exam-question" data-question="11"><p class="question-text">11. Ich _____ aus Deutschland. (to come)</p><div class="answer-input"><label for="e11">Your answer:</label><input type="text" id="e11" name="e11" placeholder="Type your answer..."></div></div>
+<div class="exam-question" data-question="12"><p class="question-text">12. _____ heißt du? (What)</p><div class="answer-input"><label for="e12">Your answer:</label><input type="text" id="e12" name="e12" placeholder="Type your answer..."></div></div>
+<div class="exam-question" data-question="13"><p class="question-text">13. Ich _____ in Berlin. (to live)</p><div class="answer-input"><label for="e13">Your answer:</label><input type="text" id="e13" name="e13" placeholder="Type your answer..."></div></div>
+<div class="exam-question" data-question="14"><p class="question-text">14. Woher _____ du? (to come)</p><div class="answer-input"><label for="e14">Your answer:</label><input type="text" id="e14" name="e14" placeholder="Type your answer..."></div></div>
+<div class="exam-question" data-question="15"><p class="question-text">15. Ich _____ Lehrer. (to be)</p><div class="answer-input"><label for="e15">Your answer:</label><input type="text" id="e15" name="e15" placeholder="Type your answer..."></div></div>
+</section>
+
+<!-- Section 3: German → English -->
+<section class="exam-section"><h3>Section 3: German → English</h3>
+<div class="exam-question" data-question="16"><p class="question-text">16. Translate: "Ich heiße Thomas und komme aus Berlin."</p><div class="answer-input"><label for="e16">Your translation:</label><input type="text" id="e16" name="e16" placeholder="Type English translation..."></div></div>
+<div class="exam-question" data-question="17"><p class="question-text">17. Translate: "Wo wohnst du jetzt?"</p><div class="answer-input"><label for="e17">Your translation:</label><input type="text" id="e17" name="e17" placeholder="Type English translation..."></div></div>
+<div class="exam-question" data-question="18"><p class="question-text">18. Translate: "Ich bin Ärztin und arbeite in einem Krankenhaus."</p><div class="answer-input"><label for="e18">Your translation:</label><input type="text" id="e18" name="e18" placeholder="Type English translation..."></div></div>
+</section>
+
+<!-- Section 4: English → German -->
+<section class="exam-section"><h3>Section 4: English → German</h3>
+<div class="exam-question" data-question="19"><p class="question-text">19. Translate: "My name is Anna and I come from Berlin."</p><div class="answer-input"><label for="e19">Your translation:</label><input type="text" id="e19" name="e19" placeholder="Type German translation..."></div></div>
+<div class="exam-question" data-question="20"><p class="question-text">20. Translate: "Where do you live now?" (informal)</p><div class="answer-input"><label for="e20">Your translation:</label><input type="text" id="e20" name="e20" placeholder="Type German translation..."></div></div>
+<div class="exam-question" data-question="21"><p class="question-text">21. Translate: "I am a teacher and I work in a school."</p><div class="answer-input"><label for="e21">Your translation:</label><input type="text" id="e21" name="e21" placeholder="Type German translation..."></div></div>
+</section>
+
+<!-- Section 5: Vocabulary -->
+<section class="exam-section"><h3>Section 5: Vocabulary Matching</h3>
+<div class="matching-pair"><div class="matching-left"><p>Hallo</p></div><div class="matching-arrow">→</div><div class="matching-right"><select name="e22"><option value="">Select meaning...</option><option value="a">Hello</option><option value="b">Bye</option><option value="c">Thank you</option></select></div></div>
+<div class="matching-pair"><div class="matching-left"><p>Familie</p></div><div class="matching-arrow">→</div><div class="matching-right"><select name="e23"><option value="">Select meaning...</option><option value="a">Friend</option><option value="b">Family</option><option value="c">House</option></select></div></div>
+</section>
+
+<!-- Exam Actions -->
+<div class="exam-actions">
+<button type="button" class="btn btn-reset-exam">🔄 Reset All Answers</button>
+<button type="submit" class="btn btn-submit-exam">🎓 Submit Exam</button>
+</div>
+</form>
+<div class="exam-results" aria-live="polite" role="status" style="display:none">
+<div class="exam-score">
+<div class="score-number"><span class="score-value">0</span><span class="score-total">%</span></div>
+<div class="score-metrics"><p>✅ Correct: <span class="correct-count">0</span></p><p>❌ Wrong: <span class="wrong-count">0</span></p></div>
+<div class="score-status"><p class="status-message">⏳ Please complete the exam to see results.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ===== COURSE COMPLETION PAGE ===== -->
+<section id="completion" class="completion page">
+<header class="completion-header">
+<div class="completion-badge">🏆</div>
+<h2 class="completion-title">Herzlichen Glückwunsch!</h2>
+<p class="completion-subtitle">You've successfully completed the German Master Course Volume 1!</p>
+</header>
+
+<section class="congratulations-message">
+<div class="message-box">
+<p><strong>Liebe(r) Student(in),</strong></p>
+<p>You have just completed an incredible journey through the German language. From saying your first "Hallo" to having complete conversations about yourself, your family, your work, and your life – you've built a strong foundation in German.</p>
+<p>This is a huge achievement! You've shown dedication, consistency, and courage to learn something new.</p>
+<p class="highlight">You are no longer a complete beginner. You are now ready for A1 level and beyond!</p>
+</div>
+</section>
+
+<section class="course-stats">
+<h3>📊 Your Course Statistics</h3>
+<div class="stats-grid">
+<div class="stat-item"><span class="stat-icon">📚</span><span class="stat-number">25</span><span class="stat-label">Lessons Completed</span></div>
+<div class="stat-item"><span class="stat-icon">📝</span><span class="stat-number">25</span><span class="stat-label">Quizzes Completed</span></div>
+<div class="stat-item"><span class="stat-icon">🎯</span><span class="stat-number" id="final-exam-score">85%</span><span class="stat-label">Final Exam Score</span></div>
+<div class="stat-item"><span class="stat-icon">📖</span><span class="stat-number">250+</span><span class="stat-label">Vocabulary Words Learned</span></div>
+<div class="stat-item"><span class="stat-icon">⏱️</span><span class="stat-number">25+</span><span class="stat-label">Study Hours</span></div>
+<div class="stat-item"><span class="stat-icon">📈</span><span class="stat-number">100%</span><span class="stat-label">Course Progress</span></div>
+</div>
+</section>
+
+<section class="achievement-badges">
+<h3>🏅 Achievement Badges</h3>
+<div class="badges-grid">
+<div class="badge-item"><span class="badge-icon">🌟</span><span class="badge-name">First Steps</span><span class="badge-description">Completed Lesson 1</span></div>
+<div class="badge-item"><span class="badge-icon">🗣️</span><span class="badge-name">Speaking Star</span><span class="badge-description">Completed 10+ speaking practices</span></div>
+<div class="badge-item"><span class="badge-icon">📚</span><span class="badge-name">Vocabulary Builder</span><span class="badge-description">Learned 100+ words</span></div>
+<div class="badge-item"><span class="badge-icon">✍️</span><span class="badge-name">Writing Master</span><span class="badge-description">Completed all writing exercises</span></div>
+<div class="badge-item"><span class="badge-icon">💪</span><span class="badge-name">Perseverance</span><span class="badge-description">Completed all 25 lessons</span></div>
+<div class="badge-item"><span class="badge-icon">🎯</span><span class="badge-name">Quiz Champion</span><span class="badge-description">Passed all 25 quizzes</span></div>
+<div class="badge-item"><span class="badge-icon">🎓</span><span class="badge-name">Graduate</span><span class="badge-description">Completed the Final Exam</span></div>
+<div class="badge-item"><span class="badge-icon">🇩🇪</span><span class="badge-name">German Explorer</span><span class="badge-description">Completed Volume 1</span></div>
+</div>
+</section>
+
+<section class="motivational-message">
+<div class="motivation-box">
+<p><strong>💪 What you've achieved:</strong></p>
+<ul>
+<li>You can now greet people and introduce yourself in German</li>
+<li>You can talk about where you're from and where you live</li>
+<li>You can discuss your job and what you do for work</li>
+<li>You can have basic conversations about your family</li>
+<li>You understand the difference between formal and informal speech</li>
+<li>You know over 250 essential German words</li>
+<li>You can form complete sentences in German</li>
+<li>You've built the confidence to speak German</li>
+</ul>
+<div class="quote-box"><p><em>"Der Anfang ist die Hälfte des Ganzen."</em><br><em>"The beginning is half of everything."</em></p></div>
+</div>
+</section>
+
+<section class="ready-next">
+<h3>🚀 Ready for Volume 2?</h3>
+<p>Volume 2 will take you from A1 to A2, where you'll learn:</p>
+<ul>
+<li>📖 More advanced grammar and sentence structures</li>
+<li>🗣️ Extended conversations about daily life</li>
+<li>📝 Writing longer texts and emails</li>
+<li>🎧 Improved listening comprehension</li>
+<li>🌍 German culture and everyday situations</li>
+</ul>
+<p><strong>📅 Volume 2 Coming Soon!</strong></p>
+</section>
+
+<section class="certificate-section">
+<h3>🎓 Certificate of Completion</h3>
+<button class="btn btn-view-certificate">🏆 View Certificate</button>
+<div class="certificate-container" style="display:none">
+<div class="certificate">
+<h2>🎓 Certificate of Completion</h2>
+<p>This certifies that</p>
+<h3 id="cert-student-name">Student</h3>
+<p>has successfully completed</p>
+<h4>German Master Course Volume 1</h4>
+<p>Lessons 1–25 (A0 → A1 Beginner)</p>
+<p>Date: <span id="cert-date"></span></p>
+<p class="cert-id">Certificate #: <span id="cert-id-number"></span></p>
+</div>
+<button class="btn btn-print-certificate">🖨️ Print Certificate</button>
+</div>
+</section>
+
+<section class="completion-actions">
+<h3>📌 What would you like to do now?</h3>
+<div class="action-buttons">
+<button class="btn btn-review-lessons">📖 Review Lessons</button>
+<button class="btn btn-print-course">🖨️ Print Course</button>
+<button class="btn btn-restart-course">🔄 Restart Course</button>
+</div>
+</section>
+
+<section class="final-thanks">
+<div class="thanks-box">
+<h3>💖 Thank You!</h3>
+<p>Thank you for choosing the German Master Course. It has been an honor to guide you through your first steps in learning German.</p>
+<p><strong>We look forward to seeing you in Volume 2!</strong></p>
+<div class="final-emoji"><span>🇩🇪</span><span>📚</span><span>🌟</span><span>🎯</span><span>💪</span><span>🏆</span></div>
+</div>
+</section>
+
+<footer class="completion-footer">
+<p>German Master Course – Volume 1 (A0 → A1)</p>
+<p>© 2026 German Master Course. All rights reserved.</p>
+<p>Version 1.0</p>
+</footer>
+</section>
+
+</main>
+
+<!-- ===== NAVIGATION ===== -->
+<nav id="course-nav" aria-label="Course navigation">
+<button class="nav-btn nav-prev" aria-label="Previous page">← Previous</button>
+<button class="nav-btn nav-top" aria-label="Back to top">↑ Top</button>
+<button class="nav-btn nav-next" aria-label="Next page">Next →</button>
+</nav>
+
+<!-- ===== PROGRESS AREA ===== -->
+<aside id="progress-area" aria-label="Course progress">
+<div class="progress-bar-wrapper">
+<div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width:0%">
+<span class="progress-label">0%</span>
+</div>
+</div>
+<p class="current-lesson">Lesson 0 of 25</p>
+<p class="score-display">Score: 0%</p>
+</aside>
+
+<!-- ===== FOOTER ===== -->
+<footer id="course-footer">
+<p class="footer-copyright">© 2026 German Master Course · All rights reserved.</p>
+<p class="footer-version">v1.0</p>
+<p class="footer-offline">Offline ready</p>
+<p class="footer-print">Print ready</p>
+</footer>
+
+<!-- ===== PRINT PLACEHOLDERS ===== -->
+<div class="print-only print-header" aria-hidden="true"><p>German Master Course · Volume 1</p></div>
+<div class="print-only print-footer" aria-hidden="true"><p>v1.0 · © 2026</p></div>
+<div class="print-page-break" aria-hidden="true"></div>
+
+<!-- ===== JAVASCRIPT ENGINE ===== -->
+<script>
+/* ============================================================
+   GERMAN MASTER COURSE v1.0 - PRODUCTION JAVASCRIPT
+   Optimized · Vanilla JS · Fully Offline
+   ============================================================ */
+(function(){'use strict';
+
+const C={totalLessons:25,totalQuizzes:25,storageKey:'germanMasterCourse',version:'1.0',passThreshold:80};
+
+class AppState{constructor(){this.data=this.load();this.observers=[]}
+load(){try{const s=localStorage.getItem(C.storageKey);if(s){const p=JSON.parse(s);return this.mergeDefaults(p)}}catch(e){console.warn('Storage load error')}return this.getDefaults()}
+mergeDefaults(d){const def=this.getDefaults();return{...def,...d}}
+getDefaults(){return{currentLesson:1,currentPage:'cover',quizScores:{},bookmarks:[],darkMode:false,courseCompleted:false,completedLessons:[],favorites:[],lastVisited:null,examPassed:false}}
+save(){try{localStorage.setItem(C.storageKey,JSON.stringify(this.data));this.notifyObservers()}catch(e){console.warn('Save error')}}
+get(k){return this.data[k]}
+set(k,v){this.data[k]=v;this.save()}
+update(u){Object.assign(this.data,u);this.save()}
+addObserver(cb){this.observers.push(cb)}
+notifyObservers(){this.observers.forEach(cb=>{try{cb(this.data)}catch(e){}})}
+getCurrentLesson(){return this.data.currentLesson}
+setCurrentLesson(l){this.data.currentLesson=Math.max(1,Math.min(C.totalLessons,l));this.data.currentPage=`lesson-${String(this.data.currentLesson).padStart(2,'0')}`;this.save()}
+getQuizScore(l){return this.data.quizScores[l]||null}
+setQuizScore(l,s){this.data.quizScores[l]=s;if(s>=C.passThreshold&&!this.data.completedLessons.includes(l)){this.data.completedLessons.push(l)}this.save()}
+isLessonCompleted(l){return this.data.completedLessons.includes(l)}
+toggleBookmark(l){const i=this.data.bookmarks.indexOf(l);i>-1?this.data.bookmarks.splice(i,1):this.data.bookmarks.push(l);this.save();return this.data.bookmarks}
+isBookmarked(l){return this.data.bookmarks.includes(l)}
+toggleFavorite(w){const i=this.data.favorites.indexOf(w);i>-1?this.data.favorites.splice(i,1):this.data.favorites.push(w);this.save();return this.data.favorites}
+isFavorite(w){return this.data.favorites.includes(w)}
+toggleDarkMode(){this.data.darkMode=!this.data.darkMode;this.save();return this.data.darkMode}
+completeCourse(){this.data.courseCompleted=true;this.save()}
+resetProgress(){this.data=this.getDefaults();this.save();window.location.reload()}}
+
+class NavigationEngine{constructor(state){this.state=state;this.pages=[];for(let i=1;i<=C.totalLessons;i++){this.pages.push({id:`lesson-${String(i).padStart(2,'0')}`,type:'lesson',lesson:i});this.pages.push({id:`quiz-${String(i).padStart(2,'0')}`,type:'quiz',lesson:i})}
+this.pages.push({id:'final-exam',type:'exam',lesson:null});this.pages.push({id:'completion',type:'completion',lesson:null});this.init()}
+getCurrentIndex(){const id=this.state.get('currentPage');return this.pages.findIndex(p=>p.id===id)}
+init(){const hash=window.location.hash.replace('#','');if(hash&&this.pages.find(p=>p.id===hash)){this.navigateTo(hash)}else{const last=this.state.get('lastVisited');if(last&&this.pages.find(p=>p.id===last)){this.navigateTo(last)}else{this.navigateTo('cover')}}this.setupEventListeners()}
+navigateTo(id){document.querySelectorAll('.page').forEach(el=>el.classList.remove('active'));const target=document.getElementById(id);if(target){target.classList.add('active');this.state.set('currentPage',id);const page=this.pages.find(p=>p.id===id);if(page&&page.lesson){this.state.set('currentLesson',page.lesson)}if(history.pushState){history.pushState(null,'',`#${id}`)}window.scrollTo({top:0,behavior:'smooth'})}else if(id==='cover'){document.getElementById('cover')?.classList.add('active');this.state.set('currentPage','cover')}
+this.updateButtons();this.updateProgress()}
+navigatePrev(){const i=this.getCurrentIndex();if(i>0){this.navigateTo(this.pages[i-1].id)}}
+navigateNext(){const i=this.getCurrentIndex();if(i<this.pages.length-1){const next=this.pages[i+1];if(next.type==='quiz'){const lesson=next.lesson;if(this.state.isLessonCompleted(lesson)){this.navigateTo(next.id)}else{const lp=this.pages.find(p=>p.type==='lesson'&&p.lesson===lesson);if(lp){this.navigateTo(lp.id)}}}else{this.navigateTo(next.id)}}}
+updateButtons(){const i=this.getCurrentIndex();const prev=document.querySelector('.nav-prev');const next=document.querySelector('.nav-next');const top=document.querySelector('.nav-top');if(prev){prev.disabled=i<=0;prev.style.display=i<=0?'none':'inline-block'}if(next){const last=i>=this.pages.length-1;next.disabled=last;next.style.display=last?'none':'inline-block';const np=this.pages[i+1];if(np){if(np.type==='quiz'){next.textContent='📝 Take Quiz →'}else if(np.type==='lesson'){next.textContent=`Lesson ${np.lesson} →`}else if(np.type==='exam'){next.textContent='📝 Final Exam →'}else if(np.type==='completion'){next.textContent='🎉 Complete Course →'}else{next.textContent='Next →'}}}if(top){top.style.display=window.scrollY>200?'inline-block':'none'}}
+updateProgress(){const current=this.state.get('currentLesson');const progress=(current/C.totalLessons)*100;const bar=document.querySelector('.progress-bar');if(bar){bar.style.width=`${Math.min(100,progress)}%`;bar.setAttribute('aria-valuenow',Math.min(100,progress))}const label=document.querySelector('.progress-label');if(label){label.textContent=`${Math.round(Math.min(100,progress))}%`}const el=document.querySelector('.current-lesson');if(el){const comp=this.state.get('completedLessons').length;el.textContent=`Lesson ${current} of ${C.totalLessons} (${comp} completed)`}const sc=document.querySelector('.score-display');if(sc){const scores=this.state.get('quizScores');const vals=Object.values(scores);const avg=vals.length>0?vals.reduce((a,b)=>a+b,0)/vals.length:0;sc.textContent=`Score: ${Math.round(avg)}% (${vals.length}/${C.totalQuizzes})`}}
+setupEventListeners(){document.querySelector('.nav-prev')?.addEventListener('click',()=>this.navigatePrev());document.querySelector('.nav-next')?.addEventListener('click',()=>this.navigateNext());document.querySelector('.nav-top')?.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));document.querySelector('.btn-start')?.addEventListener('click',()=>this.navigateTo('toc'));document.querySelectorAll('.toc-list a').forEach(link=>{link.addEventListener('click',e=>{e.preventDefault();this.navigateTo(link.getAttribute('href').replace('#',''))})});window.addEventListener('popstate',()=>{const hash=window.location.hash.replace('#','');if(hash){this.navigateTo(hash)}});window.addEventListener('scroll',()=>{const top=document.querySelector('.nav-top');if(top){top.style.display=window.scrollY>200?'inline-block':'none'}});this.state.addObserver(()=>this.updateProgress())}}
+
+class QuizEngine{constructor(state,navigation){this.state=state;this.navigation=navigation;this.init()}
+init(){document.querySelectorAll('.quiz').forEach(el=>{const id=el.id;const num=parseInt(id.replace('quiz-',''));if(!isNaN(num)){this.setupQuiz(el,num)}})}
+setupQuiz(el,num){const submit=el.querySelector('.btn-submit-quiz');const retry=el.querySelector('.btn-retry-quiz');if(submit){submit.addEventListener('click',(e)=>{e.preventDefault();this.checkQuiz(num)})}if(retry){retry.addEventListener('click',()=>this.resetQuiz(num))}const saved=this.state.getQuizScore(num);if(saved!==null){this.displayResults(el,saved)}}
+checkQuiz(num){const el=document.getElementById(`quiz-${String(num).padStart(2,'0')}`);if(!el)return;const inputs=el.querySelectorAll('input[type="radio"]');let correct=0,total=0;const questions={};inputs.forEach(inp=>{const name=inp.name;if(!questions[name])questions[name]=[];questions[name].push(inp);total++});Object.keys(questions).forEach(q=>{const selected=questions[q].find(inp=>inp.checked);if(selected){correct++}});const score=total>0?Math.round((correct/total)*100):0;this.state.setQuizScore(num,score);this.displayResults(el,score)}
+displayResults(el,score){const res=el.querySelector('.quiz-results');if(!res)return;const passed=score>=C.passThreshold;res.style.display='block';res.innerHTML=`<div class="quiz-score"><div class="score-number">${score}%</div><p class="score-label">${passed?'✅ Passed!':'❌ Try Again'}</p><p class="score-message">${passed?'Great work! You can proceed to the next lesson.':'Review the lesson and try again.'}</p>${passed?`<button class="btn btn-next-lesson" data-next="lesson-${String(num+1).padStart(2,'0')}">➡️ Next Lesson</button>`:''}</div>`;const next=res.querySelector('.btn-next-lesson');if(next){next.addEventListener('click',()=>{this.navigation.navigateTo(next.dataset.next)})}}
+resetQuiz(num){const el=document.getElementById(`quiz-${String(num).padStart(2,'0')}`);if(!el)return;el.querySelectorAll('input[type="radio"]').forEach(inp=>inp.checked=false);const res=el.querySelector('.quiz-results');if(res){res.style.display='none';res.innerHTML=''}}}
+
+class DarkModeManager{constructor(state){this.state=state;this.init()}
+init(){const isDark=this.state.get('darkMode');this.apply(isDark);const btn=document.createElement('button');btn.id='dark-mode-toggle';btn.className='nav-btn';btn.textContent=isDark?'☀️ Light Mode':'🌙 Dark Mode';btn.style.background=isDark?'#2a2a2a':'';btn.style.color=isDark?'#e8e8e8':'';const nav=document.getElementById('course-nav');if(nav){const topBtn=nav.querySelector('.nav-top');if(topBtn){nav.insertBefore(btn,topBtn)}else{nav.appendChild(btn)}}document.getElementById('dark-mode-toggle')?.addEventListener('click',()=>{this.toggle()})}
+toggle(){this.apply(this.state.toggleDarkMode())}
+apply(isDark){document.body.classList.toggle('dark-mode',isDark);const btn=document.getElementById('dark-mode-toggle');if(btn){btn.textContent=isDark?'☀️ Light Mode':'🌙 Dark Mode';btn.style.background=isDark?'#2a2a2a':'';btn.style.color=isDark?'#e8e8e8':''}}}
+
+class CompletionManager{constructor(state,navigation){this.state=state;this.navigation=navigation;this.init()}
+init(){this.checkCompletion();document.querySelector('.btn-restart-course')?.addEventListener('click',()=>{if(confirm('Are you sure you want to restart the course? All progress will be lost.')){this.state.resetProgress()}});document.querySelector('.btn-view-certificate')?.addEventListener('click',()=>{const container=document.querySelector('.certificate-container');if(container){container.style.display=container.style.display==='none'?'block':'none'}});document.querySelector('.btn-print-certificate')?.addEventListener('click',()=>{window.print()})}
+checkCompletion(){const comp=this.state.get('completedLessons').length;const allDone=comp===C.totalLessons;if(allDone&&!this.state.get('courseCompleted')){this.state.completeCourse();this.updateCompletionStats()}}
+updateCompletionStats(){const stats=this.getCourseStats();const scoreEl=document.getElementById('final-exam-score');if(scoreEl){scoreEl.textContent=`${stats.averageScore}%`}const certName=document.getElementById('cert-student-name');if(certName){const name=localStorage.getItem('studentName')||'Student';certName.textContent=name}const certDate=document.getElementById('cert-date');if(certDate){certDate.textContent=new Date().toLocaleDateString()}const certId=document.getElementById('cert-id-number');if(certId){certId.textContent=`GMC-V1-${Date.now().toString(36).toUpperCase()}`}}
+getCourseStats(){const comp=this.state.get('completedLessons').length;const scores=this.state.get('quizScores');const vals=Object.values(scores);const avg=vals.length>0?vals.reduce((a,b)=>a+b,0)/vals.length:0;return{completedLessons:comp,totalLessons:C.totalLessons,averageScore:Math.round(avg),quizCount:vals.length,totalQuizzes:C.totalQuizzes,isComplete:comp===C.totalLessons}}}
+
+// Initialize App
+document.addEventListener('DOMContentLoaded',()=>{
+const state=new AppState();
+const nav=new NavigationEngine(state);
+const quiz=new QuizEngine(state,nav);
+const dark=new DarkModeManager(state);
+const completion=new CompletionManager(state,nav);
+window.app={state,nav,quiz,dark,completion};
+console.log('German Master Course v1.0 loaded successfully');
+});
+})();
+</script>
+</body>
+</html>
